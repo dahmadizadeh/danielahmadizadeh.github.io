@@ -7,9 +7,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Get your project off the ground | Daniel Ahmadizadeh</title>
   <meta name="description" content="Four steps and free tools for students and first-time founders. Start with one person and make something they need." />
-  <link rel="canonical" href="https://www.danielahmadizadeh.com/tools" />
   <meta name="theme-color" content="hsl(195,39%,32%)" />
-  <meta property="og:url" content="https://www.danielahmadizadeh.com/tools" />
+  <meta property="og:url" content="https://www.danielahmadizadeh.com/tools.html" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Get your project off the ground." />
   <meta property="og:description" content="Four steps and free tools for students and first-time founders. Start with one person and make something they need." />
@@ -17,42 +16,14 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-  <link rel="preload" href="/fonts/Erode-Variable.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="/fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin />
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebPage",
-      "@id": "https://www.danielahmadizadeh.com/tools#page",
-      "url": "https://www.danielahmadizadeh.com/tools",
-      "name": "Get your project off the ground",
-      "description": "Four steps and free tools for students and first-time founders. Start with one person and make something they need.",
-      "inLanguage": "en",
-      "author": { "@type": "Person", "@id": "https://www.danielahmadizadeh.com/#daniel", "name": "Daniel Ahmadizadeh", "url": "https://www.danielahmadizadeh.com/" },
-      "about": { "@id": "https://www.danielahmadizadeh.com/start-with-one#framework" }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Daniel Ahmadizadeh", "item": "https://www.danielahmadizadeh.com/" },
-        { "@type": "ListItem", "position": 2, "name": "Tools", "item": "https://www.danielahmadizadeh.com/tools" }
-      ]
-    }
-  ]
-}
-  </script>
+  <link rel="preconnect" href="https://rsms.me/" />
+  <link rel="stylesheet" href="https://rsms.me/inter/inter.css" />
   <style>
-    @font-face{ font-family:Inter; src:url("/fonts/Inter-Regular.woff2") format("woff2"); font-weight:400; font-display:swap; }
-    @font-face{ font-family:Inter; src:url("/fonts/Inter-Medium.woff2") format("woff2"); font-weight:500; font-display:swap; }
-    @font-face{ font-family:Inter; src:url("/fonts/Inter-SemiBold.woff2") format("woff2"); font-weight:600; font-display:swap; }
-    @font-face{ font-family:Inter; src:url("/fonts/Inter-Bold.woff2") format("woff2"); font-weight:700; font-display:swap; }
     @font-face{
       font-family:"Erode-Variable";
-      src:url("/fonts/Erode-Variable.woff2") format("woff2"),
-          url("/fonts/Erode-Variable.woff") format("woff"),
-          url("/fonts/Erode-Variable.ttf") format("truetype");
+      src:url("fonts/Erode-Variable.woff2") format("woff2"),
+          url("fonts/Erode-Variable.woff") format("woff"),
+          url("fonts/Erode-Variable.ttf") format("truetype");
       font-weight:400 700;
       font-display:swap;
     }
@@ -211,6 +182,16 @@
     .deck{ display:grid; grid-template-columns:repeat(6,1fr); gap:1rem; } .deck li{ grid-column:span 2; aspect-ratio:16/10; border-radius:20px; background:var(--tint); padding:1.4rem; display:flex; flex-direction:column; justify-content:space-between; gap:1rem; } .deck li:nth-child(n+4){ grid-column:span 3; aspect-ratio:16/7; } .deck li:last-child{ background:var(--accent); color:var(--bg); } .deck small{ font-size:1rem; font-weight:600; } .deck strong{ font-family:var(--serif); font-weight:500; font-size:clamp(1.4rem,2.6vw,1.8rem); line-height:1.2; letter-spacing:-.015em; }
     .deckEnd{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem; } .deckEnd .button{ cursor:pointer; font-family:inherit; }
     @media (max-width:760px){ .facts3,.lesson{ grid-template-columns:minmax(0,1fr); } .hello{ flex-direction:column; align-items:flex-start; gap:1.25rem; } .hello img{ width:7rem; height:7rem; } .hello p{ font-size:1.3rem; } body{ padding:1.75rem 1.15rem 5rem; } .hero,.pick,.versus,.road,.find{ grid-template-columns:minmax(0,1fr); gap:1.5rem; } .find>div:last-child{ order:-1; } .steps li{ grid-template-columns:2.5rem minmax(0,1fr); gap:.9rem .5rem; } .do{ grid-column:1/-1; } .pick a,.versus>div{ padding:1.5rem; } .term code{ font-size:.95rem; } .panel{ padding:1rem; } }
+    .duel{ display:grid; grid-template-columns:1fr 1fr; gap:1.25rem; } .duel button{ font:inherit; color:inherit; text-align:left; cursor:pointer; display:flex; flex-direction:column; gap:.7rem; padding:1.5rem 1.5rem 1.9rem; border:3px solid transparent; border-radius:28px; background:var(--tint); transition:transform .18s ease; } .duel button:hover{ transform:translateY(-3px); } .duel [aria-pressed=true]{ border-color:var(--accent); }
+    .duel strong{ font-size:1.3rem; font-weight:640; } .duel button>span:not(.slide){ font-family:var(--serif); font-size:1.5rem; line-height:1.3; } .duel small{ font-size:1.05rem; color:var(--txt-weak); margin-top:auto; } .slide{ aspect-ratio:16/7; border-radius:16px; background:var(--accent); color:var(--bg); display:flex; align-items:center; justify-content:center; gap:1.2rem; position:relative; overflow:hidden; margin-bottom:.4rem; } .slide b{ position:relative; font-family:var(--serif); font-weight:500; font-size:clamp(1.9rem,4.4vw,3.2rem); letter-spacing:-.03em; } .slide i{ position:absolute; inset:0; opacity:.22; background:var(--bg); clip-path:polygon(0 100%,0 88%,45% 70%,75% 38%,100% 0,100% 100%); } .slide u{ text-decoration:none; width:4rem; height:4rem; flex:none; border-radius:50%; background:var(--bg); color:var(--accent); display:grid; place-items:center; font-weight:640; font-size:1.7rem; }
+    #verdict{ min-height:1.4em; }
+    .gives{ display:grid; grid-template-columns:repeat(3,1fr); gap:2.5rem; } .gives li{ display:flex; flex-direction:column; gap:.6rem; } .gives svg{ width:7.5rem; } .gives h4{ margin:.5rem 0 0; font-size:1.35rem; font-weight:640; letter-spacing:-.015em; } .gives p{ color:var(--txt-weak); font-size:1.1rem; }
+    .who1 .tick{ width:1.5rem; }
+    .book{ display:grid; grid-template-columns:1.2fr 1fr; gap:2.5rem; align-items:center; border-radius:36px; padding:clamp(1.5rem,5vw,3rem); background:var(--accent); color:var(--bg); text-decoration:none; } .book>div{ display:flex; flex-direction:column; gap:1.1rem; } .book b{ font-weight:600; } .book strong{ font-family:var(--serif); font-weight:500; font-size:clamp(1.8rem,3.6vw,2.5rem); line-height:1.12; letter-spacing:-.025em; } .book .button{ background:var(--bg); color:var(--accent); } .book ol{ display:flex; flex-direction:column; gap:.5rem; } .book li{ background:var(--bg); color:var(--txt); border-radius:14px; padding:.7rem 1.1rem; font-weight:600; } .book li:nth-child(4){ background:var(--tint); }
+    .slides{ display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; } .slides img{ display:block; width:100%; height:auto; border-radius:12px; border:1px solid var(--rule); }
+    .quiet{ background:var(--tint); color:var(--txt); } .deckEnd{ justify-content:flex-start!important; }
+    .ask div{ display:grid; grid-template-columns:13rem 1fr; gap:.25rem 1.5rem; align-items:baseline; padding:1.1rem 0; border-top:1px solid var(--rule); } .ask div:last-child{ border-bottom:1px solid var(--rule); } .ask{ margin:0; } .ask dt{ font-weight:600; font-size:1.15rem; } .ask dd{ margin:0; font-family:var(--serif); font-size:1.4rem; line-height:1.3; }
+    @media (max-width:760px){ .duel,.gives,.book{ grid-template-columns:minmax(0,1fr); } .gives{ gap:2rem; } .slides{ grid-template-columns:1fr 1fr; gap:.7rem; } .ask div{ grid-template-columns:1fr; } .book ol{ display:none; } }
     @media (max-width:760px){ .bar4{ margin-bottom:-2.5rem; } .bar4 div{ width:100%; justify-content:space-between; gap:.5rem; } .path a{ grid-template-columns:2.6rem 1fr; padding:.9rem 1.1rem; } .path span{ font-size:2.2rem; } .deck li,.deck li:nth-child(n+4){ grid-column:1/-1; aspect-ratio:auto; min-height:8.5rem; } section,.sub,.find{ scroll-margin-top:7.5rem; } #build .arrow{ left:1.5rem; } #build .phone{ right:1.25rem; } }
     @media (max-width:430px){ .panel{ grid-template-columns:1fr; } .done li{ font-size:1rem; } }
     @media (prefers-reduced-motion:reduce){ *{ transition:none!important; scroll-behavior:auto!important; } }
@@ -219,16 +200,39 @@
 </head>
 <body>
 <main>
-  <nav class="bar4" aria-label="Page"><a class="home" href="/">Daniel Ahmadizadeh</a><div><a href="#find">Find</a><a href="#ask">Ask</a><a href="#build">Build</a><a href="#share">Share</a><a href="#questions">Questions</a></div></nav>
+  <nav class="bar4" aria-label="Page"><a class="home" href="index.html">Daniel Ahmadizadeh</a><div><a href="#why">Why</a><a href="#find">Find</a><a href="#ask">Ask</a><a href="#build">Build</a><a href="#share">Share</a><a href="#questions">FAQ</a></div></nav>
 
   <header class="hero">
     <div><p class="for">For students and first-time founders</p><h1>Get your project off the ground.</h1><p class="weak">Four steps and the free tools for each one. Start with one person and make something they need. You don’t have to code.</p><a class="button" href="#find">Start with step 1</a></div>
-    <ol class="path"><li><a href="#find"><span aria-hidden="true">1</span><b>Find your One</b><small>with the MCP</small></a></li><li><a href="#ask"><span aria-hidden="true">2</span><b>Ask better questions</b><small>with a ChatGPT helper</small></a></li><li><a href="#build"><span aria-hidden="true">3</span><b>Build one small thing</b><small>with the Pack</small></a></li><li><a href="#share"><span aria-hidden="true">4</span><b>Share what happened</b><small>with a five-slide example</small></a></li></ol>
+    <ol class="path"><li><a href="#find"><span aria-hidden="true">1</span><b>Find your One</b><small>with the MCP</small></a></li><li><a href="#ask"><span aria-hidden="true">2</span><b>Ask better questions</b><small>with the call playbook</small></a></li><li><a href="#build"><span aria-hidden="true">3</span><b>Build one small thing</b><small>with the Pack</small></a></li><li><a href="#share"><span aria-hidden="true">4</span><b>Tell the story</b><small>with the pitch deck template</small></a></li></ol>
   </header>
 
   <section class="hello">
-    <img src="/headshot.webp" alt="Daniel Ahmadizadeh" width="160" height="160" loading="lazy" />
-    <div><h2>Hi, I’m Daniel.</h2><p>I teach entrepreneurship at Columbia and Stanford, and I build a bunch of my own tools with Terminal and Claude Code. I want to make that easier for you. You don’t need confidence to start. You get it by helping one person.</p></div>
+    <img src="headshot.png" alt="Daniel Ahmadizadeh" width="160" height="160" />
+    <div><h2>Hi, I’m Daniel.</h2><p>I teach entrepreneurship at Columbia and Stanford, and I build a bunch of my own tools with Terminal and Claude Code. I want to make that easier for you, so you can get going and feel sure you can do this.</p></div>
+  </section>
+
+  <section id="why">
+    <h2>Two founders pitch. Who do you believe?</h2>
+    <div class="duel">
+      <button type="button" data-pick="a" aria-pressed="false"><span class="slide" aria-hidden="true"><i></i><b>$1B</b></span><strong>Founder one</strong><span>“This will be a billion-dollar company.”</span><small>Nobody has used it yet.</small></button>
+      <button type="button" data-pick="b" aria-pressed="false"><span class="slide" aria-hidden="true"><u>M</u><b>60 → 5 min</b></span><strong>Founder two</strong><span>“This is Maya. We gave her back her Fridays. There are a million more like her, and here’s how we’ll reach them.”</span><small>Maya pays, and you can call her.</small></button>
+    </div>
+    <p class="so" id="verdict" role="status">Pick one.</p>
+    <p class="note">Both founders are made up.</p>
+    <div class="sub"><h3>What one person gives you</h3>
+    <ul class="gives">
+      <li><svg viewBox="0 0 120 80" aria-hidden="true"><path d="M10 70h24V54h24V38h24V22h28" fill="none" stroke="var(--accent)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="104" cy="9" r="7" fill="var(--accent)"/></svg><h4>Confidence</h4><p>You helped someone. Now you know you can do it.</p></li>
+      <li><svg viewBox="0 0 120 80" aria-hidden="true"><path d="M14 8h92a8 8 0 0 1 8 8v36a8 8 0 0 1-8 8H50L32 74V60H14a8 8 0 0 1-8-8V16a8 8 0 0 1 8-8z" fill="var(--accent)"/><path d="M26 27h68M26 42h42" stroke="var(--bg)" stroke-width="6" stroke-linecap="round"/></svg><h4>A story</h4><p>Investors hear big claims all day. You can show them a person.</p></li>
+      <li><svg viewBox="0 0 120 80" aria-hidden="true"><path d="M26 40C50 40 52 12 82 12M26 40h56M26 40c24 0 26 28 56 28" fill="none" stroke="var(--accent)" stroke-width="4"/><circle cx="22" cy="40" r="15" fill="var(--accent)"/><g fill="var(--accent)"><circle cx="90" cy="12" r="8"/><circle cx="90" cy="40" r="8"/><circle cx="90" cy="68" r="8"/></g></svg><h4>Your next customers</h4><p>They show you what to say, where to look and who to meet next.</p></li>
+    </ul></div>
+    <p class="so">Know one person well and you get a small picture of a whole market.</p>
+    <div class="sub"><h3>And the evidence?</h3>
+    <ul class="facts3">
+      <li><div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div><strong>1 in 4</strong><p>startups in one 2025 Y Combinator group had AI write 95% of their code. Building is getting easier.</p><a class="ul" href="https://techcrunch.com/2025/03/06/a-quarter-of-startups-in-ycs-current-cohort-have-codebases-that-are-almost-entirely-ai-generated/">TechCrunch</a></li>
+      <li><div class="bar" aria-hidden="true"><i style="width:43%"></i></div><strong>43%</strong><p>of failed startups in one study hadn’t made something enough people wanted.</p><a class="ul" href="https://www.cbinsights.com/research/report/startup-failure-reasons-top/">CB Insights</a></li>
+      <li><div class="who1" aria-hidden="true"><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="var(--accent)"/><path d="m7 12.5 3.3 3.300L17 9" fill="none" stroke="var(--bg)" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg></div><strong>116</strong><p>startups joined an experiment. Those taught to test their ideas like scientists did better than those that followed their gut.</p><a class="ul" href="https://doi.org/10.1287/mnsc.2018.3249">Management Science</a></li>
+    </ul></div>
   </section>
 
   <section id="find">
@@ -244,7 +248,8 @@
   </section>
 
   <section id="ask">
-    <div class="step"><span aria-hidden="true">2</span><h2>Ask better questions</h2><p class="weak">People are kind, so they’ll say they like your idea. Ask about what already happened instead.</p></div>
+    <div class="step"><span aria-hidden="true">2</span><h2>Ask better questions</h2><p class="weak">Think of a good doctor. They listen, look at your history, and only then recommend something.</p></div>
+    <a class="book" href="calls.html"><div><b>The call playbook</b><strong>Practice a call, take the questions with you, then score yourself.</strong><span class="button">Open the playbook</span></div><ol aria-hidden="true"><li>Welcome</li><li>Listen</li><li>Look at the history</li><li>Recommend</li><li>Follow up</li></ol></a>
     <div class="versus"><div class="before"><h3>Gets a polite answer</h3><ul class="qs"><li>Would you use this?</li><li>Do you like my idea?</li><li>How much would you pay?</li></ul></div><div class="after"><h3>Gets the truth</h3><ul class="qs"><li>When did this last happen?</li><li>What did you do about it?</li><li>What did it cost you?</li></ul></div></div>
     <div class="try"><p>Before you call, let ChatGPT check your questions. Copy this, open the GPT, and add your questions at the end.</p><div class="term"><code>Check my interview questions against The Mom Test. Which ones will only get polite answers? Rewrite those to ask about what already happened. My questions:</code><button type="button" class="copy">Copy</button></div><a class="button" href="https://chatgpt.com/g/g-NS3oFJx6E-talking-to-users-gpt">Open the Talking to Users GPT</a><p class="note">This way of asking comes from <a class="ul" href="https://www.momtestbook.com/">The Mom Test</a> by Rob Fitzpatrick.</p></div>
   </section>
@@ -270,25 +275,21 @@
   </section>
 
   <section id="share">
-    <div class="step"><span aria-hidden="true">4</span><h2>Share what happened</h2><p class="weak">Five slides are enough. Tell the story of one person, then ask for something real.</p></div>
-    <ol class="deck"><li><small>1. Who</small><strong>Maya leads a team of six.</strong></li><li><small>2. What they said</small><strong>“I feel like a babysitter with a spreadsheet.”</strong></li><li><small>3. What I made</small><strong>One page with everyone’s update.</strong></li><li><small>4. What happened</small><strong>Maya used it three Fridays in a row.</strong></li><li><small>5. What I’m asking</small><strong>Do you know someone like Maya?</strong></li></ol>
-    <div class="deckEnd"><p class="note">Maya’s story is a made-up example. Only share someone’s name and words if they say yes.</p><button type="button" class="button" id="outline">Copy the outline</button></div>
-  </section>
-
-  <section>
-    <h2>Why learn this now?</h2>
-    <ul class="facts3">
-      <li><div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div><strong>1 in 4</strong><p>startups in one 2025 Y Combinator group had AI write 95% of their code.</p><a class="ul" href="https://techcrunch.com/2025/03/06/a-quarter-of-startups-in-ycs-current-cohort-have-codebases-that-are-almost-entirely-ai-generated/">TechCrunch</a></li>
-      <li><div class="bar" aria-hidden="true"><i style="width:43%"></i></div><strong>43%</strong><p>of failed startups in one study hadn’t made something enough people wanted.</p><a class="ul" href="https://www.cbinsights.com/research/report/startup-failure-reasons-top/">CB Insights</a></li>
-      <li><div class="who1" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg></div><strong>No. 1</strong><p>Claude Code is the AI agent developers chose most in a 2026 survey. It’s the one you’ll learn here.</p><a class="ul" href="https://stackoverflow.blog/2026/10/06/the-results-of-the-2026-developer-survey-are-here/">Stack Overflow</a></li>
-    </ul>
-    <p class="so">Building got easy. Choosing what to build didn’t. That’s why you <a class="ul" href="/start-with-one">start with one</a> person.</p>
+    <div class="step"><span aria-hidden="true">4</span><h2>Tell the story</h2><p class="weak">Put your One on slide two and keep them there. Two minutes to pitch? These six slides are enough.</p></div>
+    <ol class="slides"><li><img src="deck-3.jpg" width="960" height="540" loading="lazy" alt="Slide: your company, and what you do for one person in a sentence" /></li><li><img src="deck-4.jpg" width="960" height="540" loading="lazy" alt="Slide: Meet your One, who they are and how you know them" /></li><li><img src="deck-5.jpg" width="960" height="540" loading="lazy" alt="Slide: their problem in their own words, how often it happens and what it costs" /></li><li><img src="deck-7.jpg" width="960" height="540" loading="lazy" alt="Slide: what you built for them" /></li><li><img src="deck-8.jpg" width="960" height="540" loading="lazy" alt="Slide: what changed, before and after" /></li><li><img src="deck-15.jpg" width="960" height="540" loading="lazy" alt="Slide: do you know the next one?" /></li></ol>
+    <div class="deckEnd"><a class="button" href="start-with-one-pitch-deck.pdf">Get the full template (PDF)</a><button type="button" class="button quiet" id="outline">Copy the outline</button></div>
+    <p class="note">Only share someone’s name, photo or words if they say yes.</p>
+    <div class="sub"><h3>What investors ask for, answered with one person</h3>
+    <p class="weak lead">Sequoia, a well-known investor, published <a class="ul" href="https://sequoiacap.com/article/writing-a-business-plan">what to cover in a pitch</a>. Your One helps you answer it with proof.</p>
+    <dl class="ask"><div><dt>Problem</dt><dd>What they told you, word for word</dd></div><div><dt>Solution</dt><dd>Their life before and after</dd></div><div><dt>Market</dt><dd>How many more people like them you can reach, and how</dd></div><div><dt>Competition</dt><dd>What they’d do without you</dd></div><div><dt>Business model</dt><dd>What they paid</dd></div></dl></div>
   </section>
 
   <section class="faq" id="questions">
     <h2>Questions people ask</h2>
     <details><summary>Who is this for?</summary><p>Anyone with a project they want to start, especially students and first-time founders. It could be a business, a class project or something for your community.</p></details>
     <details><summary>Do I need all four steps?</summary><p>Start where you are. If you know who has the problem, go to step 2. If you’ve already talked to them, go to step 3.</p></details>
+    <details><summary>Is one person enough to raise money?</summary><p>Usually not by itself. But one person you’ve really helped makes the rest of your pitch easier to believe. Show how you’ll reach the next ones too.</p></details>
+    <details><summary>Does starting with one mean staying small?</summary><p>No. If you know one person well, you know what to say, where to find people like them and what they’d pay. That’s how you grow.</p></details>
     <details><summary>Do I need to know how to code?</summary><p>No. You describe what you want and Claude writes the code. Your job is to say who it’s for, try it and say what’s wrong.</p></details>
     <details><summary>What if I don’t have an idea?</summary><p>Good. Start with a person instead. Ask someone you know what wasted their time this week. The MCP can help you find more people.</p></details>
     <details><summary>Is Terminal safe?</summary><p>Yes, if you know what you’re pasting. Only use commands from places you trust. Claude asks before it changes things on your computer, so read what it asks before you say yes.</p></details>
@@ -317,8 +318,10 @@
     names(document.getElementById("who").value.trim()||"Maya");
     document.querySelector(".todo").scrollIntoView({block:"nearest"});
   });
+  const said={a:"Maybe they’re right. But you only have their word for it.",b:"One person isn’t a whole market. But it’s real, and it shows where to find the next one."};
+  document.querySelectorAll("[data-pick]").forEach(b=>b.addEventListener("click",()=>{ document.querySelectorAll("[data-pick]").forEach(x=>x.setAttribute("aria-pressed",x===b)); document.getElementById("verdict").textContent=said[b.dataset.pick]; }));
   document.getElementById("outline").addEventListener("click",async e=>{
-    const b=e.currentTarget,t="1. Who: one person, by name\n2. What they said: their exact words\n3. What I made: the one small thing\n4. What happened: what they did with it\n5. What I'm asking: money, time or an introduction";
+    const b=e.currentTarget,t="1. Cover: what you do for one person, in a sentence\n2. Meet them: who they are and how you know them\n3. Their problem: their exact words, how often, what it costs\n4. What you built: the one thing it does\n5. What changed: the same measure, before and after\n6. Your ask: one introduction, customer or investment";
     try{ await navigator.clipboard.writeText(t); b.textContent="Copied"; }catch(x){ b.textContent="Couldn't copy"; }
     setTimeout(()=>b.textContent="Copy the outline",2000);
   });
