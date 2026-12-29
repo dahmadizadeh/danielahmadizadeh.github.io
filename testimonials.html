@@ -1,493 +1,369 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZFK01CM5JK"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-
-        gtag('config', 'G-ZFK01CM5JK');
-    </script>
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Daniel Ahmadizadeh</title>
-    <meta
-      name="description"
-      content="Daniel Ahmadizadeh · Brooklyn-based startup founder and teacher"
-    />
-    <meta name="theme-color" content="hsl(195, 39%, 32%, 1)" />
-
-    <link rel="stylesheet" href="styles.css">
-
-    <!-- Facebook Meta Tags -->
-    <meta property="og:url" content="https://danielahmadizadeh.com" />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Daniel Ahmadizadeh" />
-    <meta
-      property="og:description"
-      content="Daniel Ahmadizadeh · Brooklyn-based startup founder and teacher"
-    />
-    <meta property="og:image" content="https://www.danielahmadizadeh.com/og.png" />
-
-    <!-- Twitter Meta Tags -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta property="twitter:domain" content="danielahmadizadeh.com" />
-    <meta property="twitter:url" content="https://danielahmadizadeh.com" />
-    <meta name="twitter:title" content="Daniel Ahmadizadeh" />
-    <meta
-      name="twitter:description"
-      content="Daniel Ahmadizadeh · Brooklyn-based startup founder and teacher"
-    />
-    <meta name="twitter:image" content="https://www.danielahmadizadeh.com/og.png" />
-  </head>
-  <!-- ... rest of the page ... -->
-
-
-    <link rel="icon" type="image/x-icon" href="favicons/profileimg.png" />
-    <link rel="preconnect" href="https://rsms.me/" />
-    <link rel="stylesheet" href="https://rsms.me/inter/inter.css" />
-
-    <style>
-      @font-face {
-        font-family: "Erode-Variable";
-        src: url("fonts/Erode-Variable.woff2") format("woff2"),
-          url("fonts/Erode-Variable.woff") format("woff"),
-          url("fonts/Erode-Variable.ttf") format("truetype");
-        font-weight: 400 700;
-        font-display: swap;
-        font-style: normal;
-      }
-
-      @font-face {
-        font-family: "Erode-VariableItalic";
-        src: url("../fonts/Erode-VariableItalic.woff2") format("woff2"),
-          url("../fonts/Erode-VariableItalic.woff") format("woff"),
-          url("../fonts/Erode-VariableItalic.ttf") format("truetype");
-        font-weight: 400 700;
-        font-display: swap;
-        font-style: italic;
-      }
-
-      * {
-        -webkit-font-smoothing: antialiased;
-        -moz-osx-font-smoothing: grayscale;
-      }
-
-      :root {
-        font-family: "Inter", sans-serif;
-
-        --hue: 195;
-        --saturation: 39%;
-        --text-lightness: 32%;
-        --background-lightness: 96%;
-
-        --text-color: hsl(
-          var(--hue),
-          var(--saturation),
-          var(--text-lightness),
-          1
-        );
-        --text-color-hover: hsl(
-          var(--hue),
-          var(--saturation),
-          calc(var(--text-lightness) - 20%),
-          1
-        );
-        --background-color: hsl(
-          var(--hue),
-          var(--saturation),
-          var(--background-lightness),
-          1
-        );
-        --mask-color: hsl(var(--hue), var(--saturation), 32%, 0.6);
-      }
-
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --text-lightness: 86%;
-          --background-lightness: 10%;
-        }
-      }
-
-      body {
-        position: relative;
-        margin: 0;
-        padding-block: 2rem;
-        padding-inline: 2rem;
-        color: var(--text-color);
-        background-color: var(--background-color);
-        box-sizing: border-box;
-        display: flex;
-        align-items: flex-end;
-        justify-content: center;
-        min-height: 100vh;
-        min-height: 100dvh;
-      }
-
-      @media only screen and (min-width: 510px) {
-        body {
-          align-items: center;
-          padding-block: 4rem;
-          padding-inline: 2rem;
-        }
-      }
-
-      label,
-      h1 {
-        position: absolute;
-        pointer-events: none;
-        opacity: 0;
-      }
-
-      #rangeSlider {
-        position: fixed;
-        top: 0;
-        left: 0;
-        width: 100vw;
-        height: 100vh;
-        height: 100dvh;
-        z-index: 0;
-        opacity: 0;
-      }
-
-      #rangeSlider:focus-visible + .rangeSliderInstructions {
-        opacity: 1;
-        pointer-events: auto;
-      }
-
-      .rangeSliderInstructions {
-        font-size: 0.875rem;
-        position: fixed;
-        top: 3rem;
-        left: 0;
-        right: 0;
-        text-align: center;
-        opacity: 0;
-        pointer-events: none;
-      }
-
-      .rangeSliderInstructions span {
-        padding-inline: 0.25rem;
-        border-radius: 0.125rem;
-        margin-inline-end: 0.25rem;
-        background-color: var(--text-color);
-        color: var(--background-color);
-
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        text-align: center;
-        height: 1.25rem;
-      }
-
-      .contentContainer {
-        width: 100%;
-        max-width: 35rem;
-        position: relative;
-        z-index: 2;
-      }
-
-      .profilepicContainer {
-        position: relative;
-      }
-
-      img {
-        width: 4rem;
-        height: 4rem;
-        border-radius: 100%;
-      }
-
-      .mask {
-        width: 4rem;
-        height: 4rem;
-        background-color: var(--mask-color);
-        mix-blend-mode: screen;
-        position: absolute;
-        top: 0;
-        left: 0;
-        border-radius: 100%;
-      }
-
-      .infoContainer {
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
-        margin-block-end: 2rem;
-      }
-
-      @media only screen and (min-width: 510px) {
-        .infoContainer {
-          flex-direction: row;
-          justify-content: space-between;
-          align-items: flex-end;
-          margin-block-end: 4rem;
-        }
-      }
-
-      ul {
-        padding-left: 0;
-        margin-block: 1rem 0;
-        font-size: 0.875rem;
-        letter-spacing: -0.02em;
-      }
-
-      li {
-        list-style-type: none;
-        line-height: 1.25em;
-      }
-
-      .linkList {
-        display: flex;
-      }
-
-      .linkList li {
-        display: inline-flex;
-      }
-
-      .linkList li:not(:last-of-type):after {
-        content: "·";
-        margin: 0 0.25rem;
-      }
-
-      .linkList a {
-        font-weight: 500;
-        color: var(--text-color);
-        text-decoration: none;
-        border-bottom: 1px solid var(--text-color);
-        transition: all 150ms;
-      }
-
-      .linkList a:focus-visible {
-        outline-offset: 2px;
-        outline: 2px solid var(--text-color);
-      }
-
-      @media (-moz-touch-enabled: 0), (pointer: fine) {
-        .linkList a:hover {
-          color: var(--text-color-hover);
-          border-bottom: 1px solid var(--text-color-hover);
-        }
-      }
-
-      .copySuccessful {
-        position: fixed;
-        top: 0.5rem;
-        font-weight: 500;
-        font-size: 0.875rem;
-        color: var(--background-color);
-        background-color: var(--text-color);
-        padding-inline: 0.5rem;
-        padding-block: 0.25rem;
-        border-radius: 0.125rem;
-        transform: translateY(-1rem);
-        opacity: 0;
-        transition: all 250ms;
-        pointer-events: none;
-        transition-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1.275);
-      }
-
-      .copySuccessful.visible {
-        opacity: 1;
-        pointer-events: auto;
-        transform: translateY(0.5rem);
-      }
-
-      a.copyEmailLink {
-        cursor: pointer;
-      }
-
-      p {
-        font-family: "Erode-Variable";
-        font-weight: 400;
-        font-size: 1.125rem;
-        letter-spacing: -0.03em;
-      }
-
-      p a {
-        text-decoration: none;
-        color: var(--text-color);
-        border-bottom: 1px solid var(--text-color);
-        transition: all 150ms;
-      }
-
-      @media (-moz-touch-enabled: 0), (pointer: fine) {
-        p a:hover {
-          color: var(--text-color-hover);
-          border-bottom: 1px solid var(--text-color-hover);
-        }
-      }
-
-      p a:focus-visible {
-        outline-offset: 2px;
-        outline: 2px solid var(--text-color);
-      }
-
-      @media only screen and (min-width: 510px) {
-        p {
-          font-size: 1.25rem;
-        }
-      }
-
-      p strong {
-        font-weight: 600;
-        font-style: italic;
-      }
-    </style>
-  </head>
-  <body>
-    <div class="copySuccessful">
-      Copied daniel.ahmadizadeh@gmail.com to clipboard
-    </div>
-    <main>
-      <h1>Daniel Ahmadizadeh's website. Brooklyn-based startup founder and teacher.</h1>
-      <label for="rangeSlider">Hue slider</label>
-      <input
-        type="range"
-        min="0"
-        max="360"
-        value="var(--hue)"
-        class="slider"
-        id="rangeSlider"
-      />
-      <div class="rangeSliderInstructions">
-        <span><- -></span>Use the arrow keys to control hue
-      </div>
-      <div class="contentContainer">
-        <div class="profilepicContainer">
-          <img src="profilepic.jpg" alt="Profile picture of Daniel Ahmadizadeh" />
-          <div class="mask"></div>
-        </div>
-        <div class="infoContainer">
-          <ul class="personList">
-            <li><strong>Daniel Ahmadizadeh</strong></li>
-            <li>Startup founder and teacher</li>
-            <li>Brooklyn, NY</li>
-          </ul>
-          <ul class="linkList">
-            <li>
-              <a class="copyEmailLink" href="#" onclick="copyEmail()">Email</a>
-            </li>
-            <li>
-              <a target="_blank" href="https://calendly.com/daniel-ahmadizadeh/20-min"
-                >Calendly</a
-              >
-            </li>
-            <li>
-              <a target="_blank" href="https://www.ted.com/talks/daniel_ahmadizadeh_the_art_of_hustle"
-                >TED</a
-              >
-            </li> 
-            <li>
-              <a target="_blank" href="https://www.linkedin.com/in/danielahmadizadeh/"
-                >LinkedIn</a
-              >
-            </li>
-          </ul>
-        </div>
-        <p>
-          <strong>Hi, I’m Daniel </strong> — I was the CEO of two <a target="_blank" href="https://www.notion.so/dahmadizadeh/Y-Combinator-Projects-Investments-337b06ecc8134dba90516499e5712e66">Y Combinator-backed</a> startups and now work with startup founders at risk of shutting down their companies to change their trajectory. Additionally, I teach entrepreneurship at <a target="_blank" href="https://www.notion.so/dahmadizadeh/Columbia-University-4f6d57db074c4003bf4a6e882e96f336"
-                >Columbia University</a> and Stanford University.
-
-
-        </p>
-        <p>
-          My framework, “Start With One,” focuses on solving a problem first for one person. One human being can be the microcosm of the entire market.
-
-
-        </p>
-        <p>
-          My life's work is to change the way entrepreneurship is taught. From idea-led to problem-led, from theoretical personas to actual human beings, “Start With One”-led entrepreneurship is a new way of thinking about venture creation. 
-
-        </p>
-        
-        <p>
-          Through this work, students solve a problem for at least one person in a matter of weeks, and founders go from the brink of shutting down to completely changing their trajectory. Case studies and testimonials can be found <a target="blank" href="https://www.notion.so/dahmadizadeh/Start-With-One-08d904bb937a4737859e6ddaabdf5a23"
-                >here.</a
-        </p>
-        
-        <p>
-          When I’m not working on startups, I enjoy <a target="_blank" href="https://www.notion.so/dahmadizadeh/Running-860f058f862d48b8bde1cafce5f131d0"
-                >running</a> and spending time with my family. Here are some of my <a target="_blank" href="https://dahmadizadeh.notion.site/Values-5bf24fb3f12040c38fec6f70f1f67373"
-                >values</a> and a preview of the <a target="_blank" href="https://docs.google.com/document/d/1P5fuVIUWVAaUqZTjzxy4Wwg81TsaX8kL7pT7_oocJWw/edit"
-                >book</a> I’ll publish next year. Feel free to add comments to it directly!
-
-        </p>  
-
-
-      </div>
-    </main>
-  </body>
+<head>
+  <!-- Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZFK01CM5JK"></script>
   <script>
-    const rangeSlider = document.querySelector("#rangeSlider");
-    let backgroundColor;
-
-    // If localstorage is *not* empty, then...
-    if (localStorage.getItem("--hue") != null) {
-      // update the --hue variable in the DOM to the saved hue value in localstorage
-      document.documentElement.style.setProperty(
-        "--hue",
-        localStorage.getItem("--hue")
-      );
-
-      // update the accentColor variable to the same value as --background-color
-      document
-        .querySelector('meta[name="theme-color"]')
-        .setAttribute(
-          "content",
-          getComputedStyle(document.documentElement).getPropertyValue(
-            "--background-color"
-          )
-        );
-    }
-
-    // if the theme changes, update backgroundColor
-    window
-      .matchMedia("(prefers-color-scheme: dark)")
-      .addEventListener("change", ({ matches }) => {
-        document
-          .querySelector('meta[name="theme-color"]')
-          .setAttribute(
-            "content",
-            getComputedStyle(document.documentElement).getPropertyValue(
-              "--background-color"
-            )
-          );
-      });
-
-    // when the input of th range slider changes then...
-    rangeSlider.addEventListener("input", (e) => {
-      // update the --hue variable to the value of the range slider
-      document.documentElement.style.setProperty("--hue", rangeSlider.value);
-
-      // and save the value of the range slider input in localstorage
-      localStorage.setItem("--hue", rangeSlider.value);
-
-      // and update the backgroundColor variable
-      accentColor = getComputedStyle(document.documentElement).getPropertyValue(
-        "--background-color"
-      );
-
-      // and update the HTML meta tag that sets the browser theme-color
-      document
-        .querySelector('meta[name="theme-color"]')
-        .setAttribute("content", accentColor);
-    });
-
-    // when the function runs then...
-    function copyEmail() {
-      // copy the email address to clipboard
-      navigator.clipboard.writeText("daniel.ahmadizadeh@gmail.com");
-
-      // and append a class that shows the success message
-      document.querySelector(".copySuccessful").classList.add("visible");
-
-      // and remove the class again after 6s
-      setTimeout(() => {
-        document.querySelector(".copySuccessful").classList.remove("visible");
-      }, 6000);
-    }
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-ZFK01CM5JK');
   </script>
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Daniel Ahmadizadeh Testimonials: Founders and Students</title>
+  <meta name="description" content="What founders and students say about Daniel Ahmadizadeh: Haystack, Crustdata, Krokit, Pipekit, SuperTokens, UC Berkeley Haas, and his Start With One courses." />
+  <link rel="canonical" href="https://www.danielahmadizadeh.com/testimonials" />
+  <meta name="theme-color" content="hsl(195,39%,32%)" />
+
+  <!-- Social -->
+  <meta property="og:url" content="https://www.danielahmadizadeh.com/testimonials" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Daniel Ahmadizadeh" />
+  <meta property="og:title" content="What founders and students say" />
+  <meta property="og:description" content="Testimonials for Daniel Ahmadizadeh from the founders he has coached and the students he has taught." />
+  <meta property="og:image" content="https://www.danielahmadizadeh.com/testimonials-og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.danielahmadizadeh.com/testimonials#page",
+      "url": "https://www.danielahmadizadeh.com/testimonials",
+      "name": "What founders and students say about Daniel Ahmadizadeh",
+      "description": "Testimonials for Daniel Ahmadizadeh from the founders he has coached and the students he has taught.",
+      "inLanguage": "en",
+      "dateModified": "2026-12-29",
+      "about": {
+        "@type": "Person",
+        "@id": "https://www.danielahmadizadeh.com/#daniel",
+        "name": "Daniel Ahmadizadeh",
+        "url": "https://www.danielahmadizadeh.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Daniel Ahmadizadeh", "item": "https://www.danielahmadizadeh.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Testimonials", "item": "https://www.danielahmadizadeh.com/testimonials" }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="preload" href="/fonts/Erode-Variable.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/Erode-VariableItalic.woff2" as="font" type="font/woff2" crossorigin />
+
+  <style>
+    @font-face{ font-family:Inter; src:url("/fonts/Inter-Regular.woff2") format("woff2"); font-weight:400; font-display:swap; }
+    @font-face{ font-family:Inter; src:url("/fonts/Inter-Medium.woff2") format("woff2"); font-weight:500; font-display:swap; }
+    @font-face{ font-family:Inter; src:url("/fonts/Inter-SemiBold.woff2") format("woff2"); font-weight:600; font-display:swap; }
+    @font-face{ font-family:Inter; src:url("/fonts/Inter-Bold.woff2") format("woff2"); font-weight:700; font-display:swap; }
+    @font-face{
+      font-family:"Erode-Variable";
+      src:url("/fonts/Erode-Variable.woff2") format("woff2"),
+          url("/fonts/Erode-Variable.woff") format("woff"),
+          url("/fonts/Erode-Variable.ttf") format("truetype");
+      font-weight:400 700;
+      font-style:normal;
+      font-display:swap;
+    }
+    @font-face{
+      font-family:"Erode-Variable";
+      src:url("/fonts/Erode-VariableItalic.woff2") format("woff2"),
+          url("/fonts/Erode-VariableItalic.woff") format("woff"),
+          url("/fonts/Erode-VariableItalic.ttf") format("truetype");
+      font-weight:400 700;
+      font-style:italic;
+      font-display:swap;
+    }
+
+    :root{
+      --hue:195;
+      --sat:39%;
+      --txtL:24%;
+      --bgL:97%;
+      --lead:1.6;
+
+      --txt: hsl(var(--hue) var(--sat) var(--txtL));
+      --txt-weak: hsl(var(--hue) var(--sat) 33%);
+      --accent: hsl(var(--hue) calc(var(--sat) + 10%) 31%);
+      --bg: hsl(var(--hue) var(--sat) var(--bgL));
+      --tint: hsl(var(--hue) var(--sat) 90%);
+      --rule: hsl(var(--hue) var(--sat) var(--txtL) / 0.12);
+
+      --maxw: 40rem;
+      --serif: "Erode-Variable", Georgia, serif;
+    }
+
+    @media (prefers-color-scheme:dark) {
+      :root{
+        --txtL:90%;
+        --bgL:10%;
+        --txt-weak: hsl(var(--hue) var(--sat) 68%);
+        --accent: hsl(var(--hue) calc(var(--sat) + 10%) 72%);
+        --tint: hsl(var(--hue) var(--sat) 22%);
+      }
+    }
+
+    * {
+      box-sizing:border-box;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    html { scroll-behavior:smooth; }
+    @media (prefers-reduced-motion:reduce){ html{ scroll-behavior:auto; } }
+
+    body {
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif;
+      color:var(--txt);
+      background:var(--bg);
+      padding:4.5rem 1.5rem 7rem;
+      display:flex;
+      justify-content:center;
+      min-height:100vh;
+      cursor:pointer;
+    }
+
+    main {
+      width:100%;
+      max-width:var(--maxw);
+      cursor:auto;
+      display:flex;
+      flex-direction:column;
+      gap:4rem;
+    }
+
+    h1, h2, h3, p, ol, ul, figure{ margin:0; }
+    ol, ul{ padding:0; list-style:none; }
+    :focus-visible{ outline:3px solid var(--accent); outline-offset:3px; border-radius:2px; }
+
+    /* Links */
+    .link{
+      position:relative;
+      text-decoration:none;
+      color:inherit;
+      font-weight:500;
+      padding-bottom:2px;
+    }
+    .link:after{
+      content:"";
+      position:absolute;
+      left:0; right:0; bottom:0;
+      height:1px;
+      background:currentColor;
+      opacity:.22;
+      transform:scaleX(0);
+      transition:transform .18s ease, opacity .18s ease;
+    }
+    .link:hover:after{ opacity:.55; transform:scaleX(1); }
+    .link[aria-current]:after{ opacity:.55; transform:none; }
+    .ul{
+      color:inherit;
+      text-decoration:underline;
+      text-decoration-color:hsl(var(--hue) var(--sat) 50% / .35);
+      text-underline-offset:4px;
+      text-decoration-thickness:1px;
+    }
+    .ul:hover{ color:var(--accent); text-decoration-color:currentColor; }
+
+    /* Bar */
+    .bar{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:.6rem 1.5rem; padding-bottom:1.1rem; border-bottom:1px solid var(--rule); font-size:.95rem; }
+    .bar .home{ font-weight:600; }
+    .bar div{ display:flex; flex-wrap:wrap; gap:.4rem 1.4rem; }
+
+    .open{ display:flex; flex-direction:column; gap:1.5rem; }
+    h1{ font-family:var(--serif); font-weight:500; font-size:clamp(2.6rem,9vw,3.75rem); line-height:1.05; letter-spacing:-.035em; text-wrap:balance; }
+    .lede{ font-family:var(--serif); font-size:1.35rem; line-height:1.45; letter-spacing:-.015em; text-wrap:pretty; }
+
+    section{ display:flex; flex-direction:column; gap:2.25rem; }
+    h2{ font-family:var(--serif); font-weight:500; font-size:2rem; line-height:1.15; letter-spacing:-.025em; }
+
+    /* The same quotes as the home page; the ones with a photo sit beside it */
+    .quote{ display:flex; flex-direction:column; gap:.5rem; padding-left:1.25rem; border-left:2px solid var(--rule); }
+    .quote blockquote{ margin:0; font-family:var(--serif); font-style:italic; font-size:1.15rem; line-height:1.55; letter-spacing:-0.01em; text-wrap:pretty; }
+    .quote figcaption, .where{ font-size:.88rem; line-height:1.45; color:var(--txt-weak); }
+    .with{ display:grid; grid-template-columns:15rem minmax(0,1fr); gap:1.75rem; align-items:start; }
+    .with .shot{ display:flex; flex-direction:column; gap:.5rem; }
+    .with img{ width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; display:block; border-radius:14px; background:var(--tint); }
+    .with .quote{ padding-left:0; border-left:0; }
+
+    .cta{ flex-direction:row; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.5rem; padding:1.75rem 0; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); }
+    .cta div{ display:flex; flex-direction:column; gap:.25rem; flex:1 1 16rem; }
+    .ctaTitle{ font-family:inherit; font-size:1.1rem; font-weight:600; line-height:1.4; letter-spacing:0; }
+    .ctaSub{ font-size:.95rem; line-height:1.45; color:var(--txt-weak); }
+    .button{
+      display:inline-flex; align-items:center; min-height:44px; padding:0 1.4rem;
+      border:1px solid currentColor; border-radius:999px;
+      color:inherit; text-decoration:none; font-size:.95rem; font-weight:600;
+      transition:background .18s ease, color .18s ease;
+    }
+    .button:hover{ background:var(--txt); color:var(--bg); }
+    .foot{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:.75rem 1.5rem; margin-top:-2.5rem; font-size:.95rem; }
+    .foot .links{ display:flex; flex-wrap:wrap; gap:.4rem 1.4rem; }
+    .foot small{ color:var(--txt-weak); font-size:.85rem; }
+
+    @media (max-width:560px){
+      body{ padding-top:3rem; }
+      main{ gap:3.25rem; }
+      h2{ font-size:1.75rem; }
+      .with{ grid-template-columns:minmax(0,1fr); gap:1rem; }
+    }
+  </style>
+</head>
+
+<body>
+
+<main>
+
+  <nav class="bar" aria-label="Site">
+    <a class="link home" href="/">Daniel Ahmadizadeh</a>
+    <div>
+      <a class="link" href="/start-with-one">Start With One</a>
+      <a class="link" href="/testimonials" aria-current="page">Testimonials</a>
+      <a class="link" href="/tools">Tools</a>
+    </div>
+  </nav>
+
+  <header class="open">
+    <h1>What founders and students say</h1>
+    <p class="lede">Testimonials for Daniel Ahmadizadeh from the founders he has coached and the students he has taught <a class="ul" href="/start-with-one">Start With One</a>.</p>
+  </header>
+
+  <section>
+    <h2>Founders</h2>
+
+    <div class="with">
+      <div class="shot"><img src="/with-haystack.webp" alt="Daniel Ahmadizadeh with Haystack’s founders on Tower Bridge in London" width="640" height="480" /><p class="where">With Haystack’s founders in London</p></div>
+      <figure class="quote">
+        <blockquote>“Helped us from our Seed round all the way to &gt;$1m ARR - can confidently say that he’s dramatically impacted my life as a CEO, our business strategy, and business health overall. It’s likely we wouldn’t be as far as we are without Daniel’s help. I’d stake my reputation on this recommendation …”</blockquote>
+        <figcaption>Julian Colina · CEO, Haystack (YC W21)</figcaption>
+      </figure>
+    </div>
+
+    <div class="with">
+      <div class="shot"><img src="/with-crustdata.webp" alt="Daniel Ahmadizadeh with Chris Pisarski at the Crustdata booth" width="640" height="480" loading="lazy" /><p class="where">At a conference with Chris</p></div>
+      <figure class="quote">
+        <blockquote>“Daniel was our first GTM hire right after our YC batch and instrumental in scaling us from $600k to $5M+ ARR in 12 months. … One of his superpowers is customer conversations. He builds trust fast and is world class at extracting signal from users and turning it into revenue and product clarity.”</blockquote>
+        <figcaption>Chris Pisarski · Co-founder, Crustdata (YC F24)</figcaption>
+      </figure>
+    </div>
+
+    <div class="with">
+      <div class="shot"><img src="/with-krokit.webp" alt="Daniel Ahmadizadeh with the Krokit team at their customer’s headquarters in North Carolina" width="640" height="480" loading="lazy" /><p class="where">At their customer’s headquarters in North Carolina</p></div>
+      <figure class="quote">
+        <blockquote>“We went from running into brick walls with no revenue prospects to having something exciting and viable. … As a first-time founder, I learned the importance of uncovering a true pain point for one person before building a solution.”</blockquote>
+        <figcaption>Patrick Buckley · Founder and CEO, Krokit (acquired)</figcaption>
+      </figure>
+    </div>
+
+    <div class="with">
+      <div class="shot"><img src="/with-pipekit.webp" alt="Daniel Ahmadizadeh at dinner with Pipekit’s founders in New York" width="640" height="480" loading="lazy" /><p class="where">Dinner with Pipekit’s founders in New York</p></div>
+      <figure class="quote">
+        <blockquote>“His relentless pursuit of focus is invaluable for us. We’ve learned how to formulate and course-correct our company strategy with more agility as a result, and we say ‘no’ to more with increasing ease.”</blockquote>
+        <figcaption>Caelan Urquhart · CEO, Pipekit (YC S21)</figcaption>
+      </figure>
+    </div>
+
+    <figure class="quote">
+      <blockquote>“He was instrumental in helping us close our largest customer at the time (six figure deal). He provided valuable insight in understanding the customer and driving the sales process. I ran all the emails, Zoom agendas, and messages through him.”</blockquote>
+      <figcaption>Advait Ruia · CEO, SuperTokens (YC S20)</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>Students and professors</h2>
+    <figure class="quote">
+      <blockquote>“You were so great. Some of the students called you evangelical. I completely agree.”</blockquote>
+      <figcaption>Abhishek Nagaraj · Associate Professor, UC Berkeley Haas, after a guest lecture in his class</figcaption>
+    </figure>
+    <figure class="quote">
+      <blockquote>“Your class truly made an impact on me, so much that I made my yearbook quote ‘start with one’ just to attribute it to your course.”</blockquote>
+      <figcaption>Kasey · Former student, now at Indiana University’s Kelley School of Business</figcaption>
+    </figure>
+    <figure class="quote">
+      <blockquote>“We were the only group that started our presentation by talking about a specific person we knew who was deeply affected by the problem our company was trying to solve. The judges said it made us stand out and was a main reason we did so well!”</blockquote>
+      <figcaption>Former student, on placing 2nd in a pitch competition</figcaption>
+    </figure>
+    <figure class="quote">
+      <blockquote>“Truly the best event I have ever attended. Focusing on ‘the one’ had always been part of my successful ventures, but I’d never recognized its importance or been able to name it.”</blockquote>
+      <figcaption>Doğukan · Start With One talk in Istanbul</figcaption>
+    </figure>
+    <figure class="quote">
+      <blockquote>“During your call I had a bit of an aha moment: I’ve been selling to the wrong people for 5+ years.”</blockquote>
+      <figcaption>After a call with Daniel</figcaption>
+    </figure>
+    <figure class="quote">
+      <blockquote>“… the talk you gave on Tuesday at KLAK was by far the best one so far in the accelerator program.”</blockquote>
+      <figcaption>Founder at KLAK, Iceland</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>Founders he mentored in 2019</h2>
+    <figure class="quote">
+      <blockquote>“The feedback helped decrease our churn rate by 14% and a few months later our company was acquired!”</blockquote>
+      <figcaption>George Liu · Co-founder and CEO, Sundae (acquired)</figcaption>
+    </figure>
+    <figure class="quote">
+      <blockquote>“In just an hour, Daniel ran us through mock interviews and helped us craft clear statements for what we’re building, the problem we’re solving, and who our customers are. The next day, we executed that exact pitch and got accepted to Y Combinator’s W19 batch. And within the next 2 months, we turned it into a sales deck that helped us close 10 pilots with top sales teams.”</blockquote>
+      <figcaption>Justin Duan · Founder and CEO, BlitzIQ</figcaption>
+    </figure>
+    <figure class="quote">
+      <blockquote>“I closed my first few $100k investment checks using Daniel’s advice on forcing functions.”</blockquote>
+      <figcaption>Jessica Lee · Founder and CEO, Bitesize.co</figcaption>
+    </figure>
+    <figure class="quote">
+      <blockquote>“His feedback not only helped us get accepted into YC but actually re-think how we build a service that is scalable.”</blockquote>
+      <figcaption>Emmanuel Oquendo · Co-founder and CEO, BrainHi</figcaption>
+    </figure>
+  </section>
+
+  <section class="cta">
+    <div>
+      <h2 class="ctaTitle">Who’s your one?</h2>
+      <p class="ctaSub">Can’t name one yet? <a class="ul" href="/start-with-one">Read how Start With One works</a>.</p>
+    </div>
+    <a class="button" href="mailto:daniel.ahmadizadeh@gmail.com?subject=My%20one%20is">Tell me their name →</a>
+  </section>
+
+  <footer class="foot">
+    <nav class="links" aria-label="Pages">
+      <a class="link" href="/">Home</a>
+      <a class="link" href="/start-with-one">Start With One</a>
+      <a class="link" href="/tools">Tools</a>
+      <a class="link" target="_blank" href="https://startwithone.substack.com">Newsletter</a>
+    </nav>
+    <small>© 2026 Daniel Ahmadizadeh</small>
+  </footer>
+
+</main>
+
+<script>
+  // Click anywhere (not a link) to shift the site's color
+  document.body.addEventListener("click", e => {
+    if (e.target.closest("a") || String(getSelection())) return;
+    const h = Math.floor(Math.random() * 360);
+    document.documentElement.style.setProperty("--hue", h);
+    try { localStorage.setItem("--hue", h); } catch (err) {}
+  });
+
+  try {
+    const saved = localStorage.getItem("--hue");
+    if (saved) document.documentElement.style.setProperty("--hue", saved);
+  } catch (err) {}
+</script>
+
+</body>
 </html>

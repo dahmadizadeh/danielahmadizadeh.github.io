@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZFK01CM5JK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-ZFK01CM5JK');
+  </script>
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Page not found | Daniel Ahmadizadeh</title>
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="hsl(195,39%,32%)" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+  <style>
+    @font-face{ font-family:Inter; src:url("/fonts/Inter-Regular.woff2") format("woff2"); font-weight:400; font-display:swap; }
+    @font-face{ font-family:Inter; src:url("/fonts/Inter-Medium.woff2") format("woff2"); font-weight:500; font-display:swap; }
+    @font-face{ font-family:Inter; src:url("/fonts/Inter-SemiBold.woff2") format("woff2"); font-weight:600; font-display:swap; }
+    @font-face{ font-family:Inter; src:url("/fonts/Inter-Bold.woff2") format("woff2"); font-weight:700; font-display:swap; }
+    @font-face{
+      font-family:"Erode-Variable";
+      src:url("/fonts/Erode-Variable.woff2") format("woff2"),
+          url("/fonts/Erode-Variable.woff") format("woff"),
+          url("/fonts/Erode-Variable.ttf") format("truetype");
+      font-weight:400 700;
+      font-style:normal;
+      font-display:swap;
+    }
+    @font-face{
+      font-family:"Erode-Variable";
+      src:url("/fonts/Erode-VariableItalic.woff2") format("woff2"),
+          url("/fonts/Erode-VariableItalic.woff") format("woff"),
+          url("/fonts/Erode-VariableItalic.ttf") format("truetype");
+      font-weight:400 700;
+      font-style:italic;
+      font-display:swap;
+    }
+
+    :root{
+      --hue:195;
+      --sat:39%;
+      --txtL:24%;
+      --bgL:97%;
+      --lead:1.6;
+
+      --txt: hsl(var(--hue) var(--sat) var(--txtL));
+      --txt-weak: hsl(var(--hue) var(--sat) 33%);
+      --accent: hsl(var(--hue) calc(var(--sat) + 10%) 31%);
+      --bg: hsl(var(--hue) var(--sat) var(--bgL));
+      --tint: hsl(var(--hue) var(--sat) 90%);
+      --rule: hsl(var(--hue) var(--sat) var(--txtL) / 0.12);
+
+      --maxw: 40rem;
+      --serif: "Erode-Variable", Georgia, serif;
+    }
+
+    @media (prefers-color-scheme:dark) {
+      :root{
+        --txtL:90%;
+        --bgL:10%;
+        --txt-weak: hsl(var(--hue) var(--sat) 68%);
+        --accent: hsl(var(--hue) calc(var(--sat) + 10%) 72%);
+        --tint: hsl(var(--hue) var(--sat) 22%);
+      }
+    }
+
+    * {
+      box-sizing:border-box;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    html { scroll-behavior:smooth; }
+    @media (prefers-reduced-motion:reduce){ html{ scroll-behavior:auto; } }
+
+    body {
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif;
+      color:var(--txt);
+      background:var(--bg);
+      padding:4.5rem 1.5rem 7rem;
+      display:flex;
+      justify-content:center;
+      min-height:100vh;
+      cursor:pointer;
+    }
+
+    main {
+      width:100%;
+      max-width:var(--maxw);
+      cursor:auto;
+      display:flex;
+      flex-direction:column;
+      gap:4rem;
+    }
+
+    h1, h2, h3, p, ol, ul, figure{ margin:0; }
+    ol, ul{ padding:0; list-style:none; }
+    :focus-visible{ outline:3px solid var(--accent); outline-offset:3px; border-radius:2px; }
+
+    /* Links */
+    .link{
+      position:relative;
+      text-decoration:none;
+      color:inherit;
+      font-weight:500;
+      padding-bottom:2px;
+    }
+    .link:after{
+      content:"";
+      position:absolute;
+      left:0; right:0; bottom:0;
+      height:1px;
+      background:currentColor;
+      opacity:.22;
+      transform:scaleX(0);
+      transition:transform .18s ease, opacity .18s ease;
+    }
+    .link:hover:after{ opacity:.55; transform:scaleX(1); }
+    .link[aria-current]:after{ opacity:.55; transform:none; }
+    .ul{
+      color:inherit;
+      text-decoration:underline;
+      text-decoration-color:hsl(var(--hue) var(--sat) 50% / .35);
+      text-underline-offset:4px;
+      text-decoration-thickness:1px;
+    }
+    .ul:hover{ color:var(--accent); text-decoration-color:currentColor; }
+
+    /* Bar */
+    .bar{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:.6rem 1.5rem; padding-bottom:1.1rem; border-bottom:1px solid var(--rule); font-size:.95rem; }
+    .bar .home{ font-weight:600; }
+    .bar div{ display:flex; flex-wrap:wrap; gap:.4rem 1.4rem; }
+
+    .open{ display:flex; flex-direction:column; gap:1.5rem; }
+    h1{ font-family:var(--serif); font-weight:500; font-size:clamp(2.6rem,9vw,3.75rem); line-height:1.05; letter-spacing:-.035em; text-wrap:balance; }
+    .lede{ font-family:var(--serif); font-size:1.35rem; line-height:1.45; letter-spacing:-.015em; text-wrap:pretty; }
+    @media (max-width:560px){ body{ padding-top:3rem; } main{ gap:3.25rem; } }
+  </style>
+</head>
+
+<body>
+
+<main>
+  <nav class="bar" aria-label="Site">
+    <a class="link home" href="/">Daniel Ahmadizadeh</a>
+    <div>
+      <a class="link" href="/start-with-one">Start With One</a>
+      <a class="link" href="/testimonials">Testimonials</a>
+      <a class="link" href="/tools">Tools</a>
+    </div>
+  </nav>
+  <header class="open">
+    <h1>This page isn’t here</h1>
+    <p class="lede">It may have moved. <a class="ul" href="/">Go to the home page</a>, or read about <a class="ul" href="/start-with-one">Start With One</a>.</p>
+  </header>
+</main>
+
+<script>
+  try {
+    const saved = localStorage.getItem("--hue");
+    if (saved) document.documentElement.style.setProperty("--hue", saved);
+  } catch (err) {}
+</script>
+
+</body>
+</html>

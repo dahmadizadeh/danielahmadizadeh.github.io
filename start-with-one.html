@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZFK01CM5JK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-ZFK01CM5JK');
+  </script>
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Start With One Framework | Daniel Ahmadizadeh</title>
+  <meta name="description" content="Start With One is a framework for finding a company’s first real customer: solve a meaningful problem for one named person, then scale. With real examples." />
+  <link rel="canonical" href="https://www.danielahmadizadeh.com/start-with-one" />
+  <meta name="theme-color" content="hsl(195,39%,32%)" />
+
+  <!-- Social -->
+  <meta property="og:url" content="https://www.danielahmadizadeh.com/start-with-one" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Daniel Ahmadizadeh" />
+  <meta property="og:title" content="Start With One" />
+  <meta property="og:description" content="A framework for finding a company’s first real customer: solve a meaningful problem for one named person, then scale." />
+  <meta property="og:image" content="https://www.danielahmadizadeh.com/start-with-one-og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="A room full of people in Colombo, each holding up one finger. Start With One, by Daniel Ahmadizadeh." />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.danielahmadizadeh.com/start-with-one#article",
+      "headline": "Start With One: a framework for finding a company’s first real customer",
+      "description": "Start With One is a framework for finding a company’s first real customer: solve a meaningful problem for one named person, then scale.",
+      "url": "https://www.danielahmadizadeh.com/start-with-one",
+      "mainEntityOfPage": "https://www.danielahmadizadeh.com/start-with-one",
+      "image": [
+        "https://www.danielahmadizadeh.com/start-with-one-og.jpg",
+        "https://www.danielahmadizadeh.com/start-with-one-colombo.jpg"
+      ],
+      "inLanguage": "en",
+      "datePublished": "2026-12-29",
+      "dateModified": "2026-12-29",
+      "author": { "@id": "https://www.danielahmadizadeh.com/#daniel" },
+      "publisher": { "@id": "https://www.danielahmadizadeh.com/#daniel" },
+      "about": { "@id": "https://www.danielahmadizadeh.com/start-with-one#framework" },
+      "video": { "@id": "https://www.danielahmadizadeh.com/start-with-one#clip" }
+    },
+    {
+      "@type": ["CreativeWork", "DefinedTerm"],
+      "@id": "https://www.danielahmadizadeh.com/start-with-one#framework",
+      "name": "Start With One",
+      "alternateName": "Start With One framework",
+      "description": "A framework for finding a company’s first real customer: solve a meaningful problem for one named person, then scale.",
+      "url": "https://www.danielahmadizadeh.com/start-with-one",
+      "creator": { "@id": "https://www.danielahmadizadeh.com/#daniel" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.danielahmadizadeh.com/#daniel",
+      "name": "Daniel Ahmadizadeh",
+      "url": "https://www.danielahmadizadeh.com/",
+      "image": "https://www.danielahmadizadeh.com/daniel-ahmadizadeh.jpg",
+      "jobTitle": "Head of Growth",
+      "worksFor": { "@type": "Organization", "name": "Crustdata", "url": "https://crustdata.com/" },
+      "sameAs": [
+        "https://www.linkedin.com/in/danielahmadizadeh/",
+        "https://www.ycombinator.com/founders/daniel-ahmadizadeh"
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.danielahmadizadeh.com/start-with-one#clip",
+      "name": "The Start With One question",
+      "description": "Daniel Ahmadizadeh explains Start With One on the Replit Showcase: ask for the name of one human being, then get a meaningful commitment.",
+      "thumbnailUrl": "https://www.danielahmadizadeh.com/swo-poster.jpg",
+      "contentUrl": "https://www.danielahmadizadeh.com/swo-clip.mp4",
+      "uploadDate": "2026-10-25T17:12:38-07:00",
+      "duration": "PT1M33S",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Daniel Ahmadizadeh", "item": "https://www.danielahmadizadeh.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Start With One", "item": "https://www.danielahmadizadeh.com/start-with-one" }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="preload" href="/fonts/Erode-Variable.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin />
+
+  <style>
+    @font-face{ font-family:Inter; src:url("/fonts/Inter-Regular.woff2") format("woff2"); font-weight:400; font-display:swap; }
+    @font-face{ font-family:Inter; src:url("/fonts/Inter-Medium.woff2") format("woff2"); font-weight:500; font-display:swap; }
+    @font-face{ font-family:Inter; src:url("/fonts/Inter-SemiBold.woff2") format("woff2"); font-weight:600; font-display:swap; }
+    @font-face{ font-family:Inter; src:url("/fonts/Inter-Bold.woff2") format("woff2"); font-weight:700; font-display:swap; }
+    @font-face{
+      font-family:"Erode-Variable";
+      src:url("/fonts/Erode-Variable.woff2") format("woff2"),
+          url("/fonts/Erode-Variable.woff") format("woff"),
+          url("/fonts/Erode-Variable.ttf") format("truetype");
+      font-weight:400 700;
+      font-style:normal;
+      font-display:swap;
+    }
+    @font-face{
+      font-family:"Erode-Variable";
+      src:url("/fonts/Erode-VariableItalic.woff2") format("woff2"),
+          url("/fonts/Erode-VariableItalic.woff") format("woff"),
+          url("/fonts/Erode-VariableItalic.ttf") format("truetype");
+      font-weight:400 700;
+      font-style:italic;
+      font-display:swap;
+    }
+
+    :root{
+      --hue:195;
+      --sat:39%;
+      --txtL:24%;
+      --bgL:97%;
+      --lead:1.6;
+
+      --txt: hsl(var(--hue) var(--sat) var(--txtL));
+      --txt-weak: hsl(var(--hue) var(--sat) 33%);
+      --accent: hsl(var(--hue) calc(var(--sat) + 10%) 31%);
+      --bg: hsl(var(--hue) var(--sat) var(--bgL));
+      --tint: hsl(var(--hue) var(--sat) 90%);
+      --rule: hsl(var(--hue) var(--sat) var(--txtL) / 0.12);
+
+      --maxw: 40rem;
+      --serif: "Erode-Variable", Georgia, serif;
+    }
+
+    @media (prefers-color-scheme:dark) {
+      :root{
+        --txtL:90%;
+        --bgL:10%;
+        --txt-weak: hsl(var(--hue) var(--sat) 68%);
+        --accent: hsl(var(--hue) calc(var(--sat) + 10%) 72%);
+        --tint: hsl(var(--hue) var(--sat) 22%);
+      }
+    }
+
+    * {
+      box-sizing:border-box;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    html { scroll-behavior:smooth; }
+    @media (prefers-reduced-motion:reduce){ html{ scroll-behavior:auto; } }
+
+    body {
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif;
+      color:var(--txt);
+      background:var(--bg);
+      padding:4.5rem 1.5rem 7rem;
+      display:flex;
+      justify-content:center;
+      min-height:100vh;
+      cursor:pointer;
+    }
+
+    main {
+      width:100%;
+      max-width:var(--maxw);
+      cursor:auto;
+      display:flex;
+      flex-direction:column;
+      gap:4rem;
+    }
+
+    h1, h2, h3, p, ol, ul, figure{ margin:0; }
+    ol, ul{ padding:0; list-style:none; }
+    :focus-visible{ outline:3px solid var(--accent); outline-offset:3px; border-radius:2px; }
+
+    /* Links */
+    .link{
+      position:relative;
+      text-decoration:none;
+      color:inherit;
+      font-weight:500;
+      padding-bottom:2px;
+    }
+    .link:after{
+      content:"";
+      position:absolute;
+      left:0; right:0; bottom:0;
+      height:1px;
+      background:currentColor;
+      opacity:.22;
+      transform:scaleX(0);
+      transition:transform .18s ease, opacity .18s ease;
+    }
+    .link:hover:after{ opacity:.55; transform:scaleX(1); }
+    .link[aria-current]:after{ opacity:.55; transform:none; }
+    .ul{
+      color:inherit;
+      text-decoration:underline;
+      text-decoration-color:hsl(var(--hue) var(--sat) 50% / .35);
+      text-underline-offset:4px;
+      text-decoration-thickness:1px;
+    }
+    .ul:hover{ color:var(--accent); text-decoration-color:currentColor; }
+
+    /* Bar */
+    .bar{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:.6rem 1.5rem; padding-bottom:1.1rem; border-bottom:1px solid var(--rule); font-size:.95rem; }
+    .bar .home{ font-weight:600; }
+    .bar div{ display:flex; flex-wrap:wrap; gap:.4rem 1.4rem; }
+
+    /* Opening */
+    .open{ display:flex; flex-direction:column; gap:1.5rem; }
+    h1{ font-family:var(--serif); font-weight:500; font-size:clamp(3rem,11vw,4.5rem); line-height:1; letter-spacing:-.035em; }
+    .lede{ font-family:var(--serif); font-size:1.5rem; line-height:1.4; letter-spacing:-.015em; text-wrap:pretty; }
+    .by{ display:flex; align-items:center; gap:.85rem; font-size:.95rem; line-height:1.45; color:var(--txt-weak); }
+    .by img{ width:3rem; height:3rem; flex:none; border-radius:50%; display:block; }
+    .by time{ display:block; font-size:.88rem; }
+    .nb{ white-space:nowrap; }
+    .room{ margin-inline:calc(50% - min(31rem, 50vw - 2rem)); display:flex; flex-direction:column; gap:.75rem; }
+    .room img{ width:100%; height:auto; aspect-ratio:1928/856; object-fit:cover; display:block; border-radius:14px; background:var(--tint); }
+    figcaption, .small{ font-size:.88rem; color:var(--txt-weak); }
+
+    /* Sections */
+    section{ display:flex; flex-direction:column; gap:1.75rem; scroll-margin-top:2rem; }
+    h2{ font-family:var(--serif); font-weight:500; font-size:2rem; line-height:1.15; letter-spacing:-.025em; text-wrap:balance; }
+    h3{ font-size:1.05rem; font-weight:600; line-height:1.4; }
+    .body{ font-family:var(--serif); font-size:1.125rem; line-height:var(--lead); letter-spacing:-0.01em; text-wrap:pretty; }
+    .asked{ font-size:.95rem; font-weight:600; color:var(--accent); margin-bottom:-.75rem; }
+    h2.question{ font-weight:400; font-style:italic; font-size:1.85rem; line-height:1.35; letter-spacing:-0.015em; }
+    .clip{ display:flex; flex-wrap:wrap; align-items:center; gap:1.25rem 1.75rem; }
+    .clip video{ width:13.75rem; aspect-ratio:9/16; flex:none; border-radius:14px; background:#111; object-fit:cover; }
+    .clipText{ flex:1 1 16rem; display:flex; flex-direction:column; gap:.9rem; }
+    details summary{ cursor:pointer; font-size:.95rem; font-weight:500; min-height:2.75rem; display:flex; align-items:center; gap:.5rem; list-style:none; }
+    details summary::-webkit-details-marker{ display:none; }
+    details summary:after{ content:""; width:.5rem; height:.5rem; border-right:1.5px solid; border-bottom:1.5px solid; transform:translateY(-.15rem) rotate(45deg); transition:transform .18s ease; }
+    details[open] summary:after{ transform:translateY(.1rem) rotate(225deg); }
+    .said{ display:flex; flex-direction:column; gap:.9rem; padding:.5rem 0 .25rem; }
+
+    /* Rows: a name on the left, the story on the right */
+    .rows{ border-top:1px solid var(--rule); }
+    .rows li{ display:grid; grid-template-columns:11.5rem minmax(0,1fr); gap:.35rem 1.75rem; padding:1.4rem 0; border-bottom:1px solid var(--rule); }
+    .rows .small{ line-height:1.45; margin-top:.2rem; }
+
+    .steps{ counter-reset:step; display:flex; flex-direction:column; gap:1.6rem; }
+    .steps li{ counter-increment:step; display:grid; grid-template-columns:2.25rem minmax(0,1fr); }
+    .steps li:before{ content:counter(step); font-family:var(--serif); font-size:1.7rem; line-height:1.1; color:var(--accent); }
+    .steps h3{ margin-bottom:.25rem; }
+
+    .talk{ display:flex; flex-direction:column; gap:.75rem; }
+    .talk img{ width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; object-position:50% 20%; display:block; border-radius:14px; background:var(--tint); }
+
+    /* Same rows as the home page */
+    .facts{ border-top:1px solid var(--rule); }
+    .fact{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:.25rem 1.5rem; padding:1.1rem 0; border-bottom:1px solid var(--rule); }
+    .fact strong{ font-size:1.05rem; font-weight:600; }
+    .fact span{ font-size:.95rem; color:var(--txt-weak); }
+
+    /* Invitation */
+    .cta{ flex-direction:row; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.5rem; padding:1.75rem 0; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); }
+    .cta div{ display:flex; flex-direction:column; gap:.25rem; flex:1 1 16rem; }
+    .ctaTitle{ font-family:inherit; font-size:1.1rem; font-weight:600; line-height:1.4; letter-spacing:0; }
+    .ctaSub{ font-size:.95rem; line-height:1.45; color:var(--txt-weak); }
+    .button{
+      display:inline-flex; align-items:center; min-height:44px; padding:0 1.4rem;
+      border:1px solid currentColor; border-radius:999px;
+      color:inherit; text-decoration:none; font-size:.95rem; font-weight:600;
+      transition:background .18s ease, color .18s ease;
+    }
+    .button:hover{ background:var(--txt); color:var(--bg); }
+    .foot{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:.75rem 1.5rem; margin-top:-2.5rem; font-size:.95rem; }
+    .foot .links{ display:flex; flex-wrap:wrap; gap:.4rem 1.4rem; }
+    .foot small{ color:var(--txt-weak); font-size:.85rem; }
+
+    @media (max-width:560px){
+      body{ padding-top:3rem; }
+      main{ gap:3.25rem; }
+      .lede{ font-size:1.35rem; }
+      .room{ margin-inline:0; }
+      .room img{ aspect-ratio:4/3; }
+      h2{ font-size:1.75rem; }
+      h2.question{ font-size:1.55rem; }
+      .clip video{ width:100%; max-width:18rem; }
+      .rows li{ grid-template-columns:minmax(0,1fr); gap:.6rem; }
+      .fact{ flex-direction:column; }
+    }
+  </style>
+</head>
+
+<body>
+
+<main>
+
+  <nav class="bar" aria-label="Site">
+    <a class="link home" href="/">Daniel Ahmadizadeh</a>
+    <div>
+      <a class="link" href="/start-with-one" aria-current="page">Start With One</a>
+      <a class="link" href="/testimonials">Testimonials</a>
+      <a class="link" href="/tools">Tools</a>
+    </div>
+  </nav>
+
+  <header class="open">
+    <h1>Start With One</h1>
+    <p class="lede">Start With One is a framework for finding a company’s first real customer: solve a meaningful problem for one named person, then scale.</p>
+    <p class="by"><img src="/headshot.webp" alt="" width="48" height="48" /><span>Created by <a class="ul" href="/">Daniel Ahmadizadeh</a>, 2x Y Combinator CEO<time datetime="2026-12-29">Updated December 29, 2026</time></span></p>
+  </header>
+
+  <figure class="room">
+    <picture>
+      <source media="(max-width:560px)" type="image/webp" srcset="/start-with-one-colombo-mobile.webp" width="840" height="630" />
+      <source type="image/webp" srcset="/start-with-one-colombo-800.webp 800w, /start-with-one-colombo-1200.webp 1200w, /start-with-one-colombo-1920.webp 1920w" sizes="(max-width:1056px) calc(100vw - 4rem), 62rem" />
+      <img src="/start-with-one-colombo.jpg" alt="Daniel Ahmadizadeh and a room full of people in Colombo, Sri Lanka, each holding up one finger" width="1600" height="710" fetchpriority="high" />
+    </picture>
+    <figcaption>The Start With One talk at Hatch in Colombo, Sri Lanka, 2026</figcaption>
+  </figure>
+
+  <section id="question">
+    <p class="asked">The first question I ask every founder and every student</p>
+    <h2 class="question">Can you give me the name of one human being whose problem you’ve meaningfully solved?</h2>
+    <div class="clip">
+      <video controls playsinline preload="none" poster="/swo-poster.jpg" aria-label="Daniel asking the Start With One question on the Replit Showcase">
+        <source src="/swo-clip.mp4" type="video/mp4" />
+        <track kind="captions" src="/swo-clip.vtt" srclang="en" label="English" />
+        <a href="https://youtu.be/PXLTgW48TGo?t=1743">Watch on YouTube</a>
+      </video>
+      <div class="clipText">
+        <p class="body">Most can’t answer it. They say “truck drivers” or “25-to-36-year-olds.” Start With One is the framework I teach for getting to a real name.</p>
+        <p class="body">Before you help millions of people, solve a problem for one. Then two, then three.</p>
+        <p class="small"><a class="ul" target="_blank" href="https://youtu.be/PXLTgW48TGo?t=1082">Full Replit interview →</a></p>
+      </div>
+    </div>
+    <details>
+      <summary>Read the transcript</summary>
+      <div class="said">
+        <p class="body">Most founders that I meet, most builders that I meet, I ask them one question. Literally one question, and I ask, “In the months or years that you’ve worked on your project, give me the name of one human being who you’ve meaningfully solved the problem for.” And most people can’t give you a name. They literally can’t give you a name. They might say John Doe or truck drivers. I’m like, “No, no, what’s her name?”</p>
+        <p class="body">And so the framework is called Start With One. Before we help millions of people, I think we could all agree that the road to there starts with literally one.</p>
+        <p class="body">So to answer your question, Raymmar, the way that the framework is, it’s not taking someone’s words as face value. If someone says, “I love what you’ve built. I love your idea,” how much does that cost them to say that? $0, right? So you need the customer, the person you’re building [for], to actually give you a meaningful commitment.</p>
+        <p class="body">And so what prototyping and what building in Replit has allowed me to do, has allowed our team to do, is to reduce the time that it takes to get to the truth, and the truth is felt when you actually not only give them the prototype, but now you say, “Pay up.” Pay the man his money. That signal. Right? That’s the signal on our side. Otherwise, then we spend months, years building something that nobody actually needs.</p>
+        <p class="body">So that’s the framework and that’s the approach. Get a meaningful commitment. And you might say, “Oh, well, we need to build it first before they pay.” First of all, they could commit money. If they don’t have the money right now, get them to commit their time. So for this particular champion at this consulting firm, before we got their budget, they were committing so much of their time, and that allowed us to know that this is a real problem that they have. Otherwise they wouldn’t be wasting their time.</p>
+      </div>
+    </details>
+  </section>
+
+  <section id="how-it-works">
+    <h2>How does <span class="nb">Start With One</span> work?</h2>
+    <ul class="rows">
+      <li>
+        <h3>Start with one</h3>
+        <p class="body">A named person, not a persona. One real customer is a small copy of a whole market. Airbnb began with an air mattress and a guest who needed somewhere to sleep during a sold-out conference.</p>
+      </li>
+      <li>
+        <h3>Hair on fire</h3>
+        <p class="body">Look for the person whose problem is so urgent they would grab a brick to put the fire out. Your first product is the brick. It improves later.</p>
+      </li>
+      <li>
+        <h3>Three commitments</h3>
+        <p class="body">Compliments cost nothing, so they mean nothing. A real customer gives you a meaningful amount of money, time, or reputation. If they give none of the three, they are not the one. Move on.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="examples">
+    <h2>What happens when founders use it?</h2>
+    <ul class="rows">
+      <li>
+        <div><h3>Slay School</h3><p class="small">Their one: Kevin, a student</p></div>
+        <p class="body">Ali Jiwani had users and revenue and wanted better retention. I asked him for the name of the one user who would be severely disappointed if the product shut down. His team could not name anyone. They flew to San Francisco, spent three hours with a student named Kevin, and rebuilt around what they learned. Slay School passed 100,000 users in under six months.</p>
+      </li>
+      <li>
+        <div><h3>A logistics startup</h3><p class="small">Their one: George, who runs ten trucks</p></div>
+        <p class="body">George’s trucks drive empty 30% of the time, and he pays $500 a month for the fix. The founder could name him. That answer earned my first check into the company.</p>
+      </li>
+      <li>
+        <div><h3>Krokit</h3><p class="small">Revenue per customer up 17x</p></div>
+        <p class="body">Krokit was near shutdown, selling financial data to franchise owners. We found what those owners would actually pay for: bookkeeping. The company was later acquired. “I learned the importance of uncovering a true pain point for one person before building a solution,” says CEO Patrick Buckley.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="find-your-one">
+    <h2>How do you find your one?</h2>
+    <ol class="steps">
+      <li><div>
+        <h3>Name one person</h3>
+        <p class="body">A real person with a problem you could solve. Someone you already know is best.</p>
+      </div></li>
+      <li><div>
+        <h3>Listen like a good doctor</h3>
+        <p class="body">Ask, listen, and diagnose before prescribing. Never pitch the idea. People are kind, so they’ll say they like it. Ask about what already happened instead: <em>When did this last happen? What did you do about it? What did it cost you?</em></p>
+      </div></li>
+      <li><div>
+        <h3>Review the game film</h3>
+        <p class="body">Record every conversation, with permission, and go over it the way athletes review game film.</p>
+      </div></li>
+      <li><div>
+        <h3>Ask for a commitment</h3>
+        <p class="body">If they don’t have the money right now, get them to commit their time.</p>
+      </div></li>
+      <li><div>
+        <h3>Find the next one</h3>
+        <p class="body">Solve it for one, then two, then three. How many more Georges are there?</p>
+      </div></li>
+    </ol>
+    <p class="body">My <a class="ul" href="/tools">free tools</a> help with each step. Two of these ideas started with other people: hair on fire is <a class="ul" target="_blank" href="https://www.ycombinator.com/blog/the-real-product-market-fit/">Michael Seibel’s image</a>, and the interview questions come from <a class="ul" target="_blank" href="https://www.momtestbook.com/">The Mom Test</a> by Rob Fitzpatrick, the only book I require.</p>
+  </section>
+
+  <section id="origin">
+    <h2>Where did <span class="nb">Start With One</span> come from?</h2>
+    <p class="body">My startup, Riley, went from $5K to $85K a month during Y Combinator. One customer would’ve missed us if we disappeared: Barry Jenkins, a real estate agent in Virginia Beach. I chased a bigger market instead of finding more people like Barry, and eventually shut the company down and returned what was left to investors. I teach this framework so fewer founders spend years on something nobody needs.</p>
+  </section>
+
+  <section id="taught">
+    <h2>Where is <span class="nb">Start With One</span> taught?</h2>
+    <figure class="talk">
+      <img src="/start-with-one-istanbul.webp" alt="Daniel Ahmadizadeh speaking into a microphone at a Start With One talk in Istanbul" width="850" height="630" loading="lazy" />
+      <figcaption>Istanbul, October 2026</figcaption>
+    </figure>
+    <p class="body">I’ve taught 639 students across 18 courses and given this talk more than a hundred times, most recently in Colombo, Helsinki, Reykjavik and Istanbul. Every student leaves with three things: the name of one real person, evidence of a commitment from that person, and a recorded customer conversation they have reviewed.</p>
+    <div class="facts">
+      <div class="fact"><strong>Columbia University</strong><span>Entrepreneurship instructor, live cohorts</span></div>
+      <div class="fact"><strong>Stanford University</strong><span>Entrepreneurship instructor, live cohorts</span></div>
+      <div class="fact"><strong>UC Berkeley Haas</strong><span>Guest lecture, October 2026</span></div>
+      <div class="fact"><strong>D.Y. Patil</strong><span>240 MBA students, spring 2025</span></div>
+      <div class="fact"><strong>Workshops</strong><span>Babson, KLAK (Iceland), Hatch (Sri Lanka)</span></div>
+    </div>
+    <p class="body">Universities and accelerators: I give guest lectures, workshops, and full courses. <a class="ul" href="mailto:daniel.ahmadizadeh@gmail.com?subject=Start%20With%20One%20at%20our%20school">Email me</a>, or read <a class="ul" href="/testimonials">what founders and students say</a>.</p>
+  </section>
+
+  <section class="cta">
+    <div>
+      <h2 class="ctaTitle">Who’s your one?</h2>
+      <p class="ctaSub">Can’t name one yet? <a class="ul" href="/tools#find">Find them with the free tools</a>.</p>
+    </div>
+    <a class="button" href="mailto:daniel.ahmadizadeh@gmail.com?subject=My%20one%20is">Tell me their name →</a>
+  </section>
+
+  <footer class="foot">
+    <nav class="links" aria-label="Pages">
+      <a class="link" href="/">Home</a>
+      <a class="link" href="/testimonials">Testimonials</a>
+      <a class="link" href="/tools">Tools</a>
+      <a class="link" target="_blank" href="https://startwithone.substack.com">Newsletter</a>
+    </nav>
+    <small>© 2026 Daniel Ahmadizadeh</small>
+  </footer>
+
+</main>
+
+<script>
+  // Click anywhere (not a link, the video or the transcript) to shift the site's color
+  document.body.addEventListener("click", e => {
+    if (e.target.closest("a, video, details") || String(getSelection())) return;
+    const h = Math.floor(Math.random() * 360);
+    document.documentElement.style.setProperty("--hue", h);
+    try { localStorage.setItem("--hue", h); } catch (err) {}
+  });
+
+  try {
+    const saved = localStorage.getItem("--hue");
+    if (saved) document.documentElement.style.setProperty("--hue", saved);
+  } catch (err) {}
+</script>
+
+</body>
+</html>
