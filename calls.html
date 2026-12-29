@@ -339,6 +339,13 @@ Transcript:</code><button type="button" class="copy">Copy</button></div></div>
   $("next").addEventListener("click",()=>{ if(n>=M.length){ n=0; good=0; return show(); } n++; if(n<M.length) return show(); $("count").textContent="Done"; $("they").textContent=good+" of "+M.length; $("opts").replaceChildren(); $("why").textContent=good===M.length?"You’re ready. Call someone today.":"Good practice. Try again, or call someone today and use one of these."; $("next").textContent="Practice again"; });
   show();
   $("card").addEventListener("change",()=>{ const f=[...document.querySelectorAll("fieldset")],v=f.map(x=>x.querySelector("input:checked")); const got=v.filter(Boolean), sum=got.reduce((a,x)=>a+ +x.value,0); $("sum").textContent=sum+" / 20"; if(got.length<f.length){ $("read").textContent=(f.length-got.length)+" to go."; return; } let low=0; v.forEach((x,i)=>{ if(+x.value<+v[low].value)low=i; }); $("read").textContent=sum===20?"A great call. Book the next one.":"Next time, work on one line: "+f[low].dataset.t.toLowerCase()+". Aim for: “"+(low===3?"Three or more questions about the past":f[low].dataset.fix)+".”"; });
+  // Click anywhere empty for a new colour, like the home page
+  document.body.addEventListener("click",e=>{
+    if(e.target.closest("a,button,input,label,summary,details,.play,fieldset,code,pre,video")||String(getSelection())) return;
+    const h=Math.floor(Math.random()*360);
+    document.documentElement.style.setProperty("--hue",h);
+    try{ localStorage.setItem("--hue",h); }catch(x){}
+  });
 </script>
 </body>
 </html>
