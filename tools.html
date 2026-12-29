@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZFK01CM5JK"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ZFK01CM5JK');</script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tools | Daniel Ahmadizadeh</title>
+  <meta name="description" content="Free tools for turning an idea into an app one real person needs. No coding." />
+  <meta name="theme-color" content="hsl(195,39%,32%)" />
+  <meta property="og:url" content="https://www.danielahmadizadeh.com/tools.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Build an app one person needs." />
+  <meta property="og:description" content="Free tools for turning an idea into an app one real person needs. No coding." />
+  <meta property="og:image" content="https://www.danielahmadizadeh.com/tools-og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="preconnect" href="https://rsms.me/" />
+  <link rel="stylesheet" href="https://rsms.me/inter/inter.css" />
+  <style>
+    @font-face{
+      font-family:"Erode-Variable";
+      src:url("fonts/Erode-Variable.woff2") format("woff2"),
+          url("fonts/Erode-Variable.woff") format("woff"),
+          url("fonts/Erode-Variable.ttf") format("truetype");
+      font-weight:400 700;
+      font-display:swap;
+    }
+
+    :root{
+      --hue:195;
+      --sat:39%;
+      --txtL:24%;
+      --bgL:97%;
+      --lead:1.6;
+
+      --txt: hsl(var(--hue) var(--sat) var(--txtL));
+      --txt-weak: hsl(var(--hue) var(--sat) calc(var(--txtL) + 10%));
+      --accent: hsl(var(--hue) calc(var(--sat) + 10%) 32%);
+      --bg: hsl(var(--hue) var(--sat) var(--bgL));
+      --tint: hsl(var(--hue) var(--sat) 90%);
+      --rule: hsl(var(--hue) var(--sat) var(--txtL) / 0.12);
+
+      --maxw: 40rem;
+      --serif: "Erode-Variable", Georgia, serif;
+    }
+
+    @media (prefers-color-scheme:dark) {
+      :root{
+        --txtL:90%;
+        --bgL:10%;
+        --txt-weak: hsl(var(--hue) var(--sat) 68%);
+        --accent: hsl(var(--hue) calc(var(--sat) + 10%) 72%);
+        --tint: hsl(var(--hue) var(--sat) 22%);
+      }
+    }
+
+    * {
+      box-sizing:border-box;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    html { scroll-behavior:smooth; }
+
+    body {
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif;
+      color:var(--txt);
+      background:var(--bg);
+      padding:4.5rem 1.5rem 7rem;
+      display:flex;
+      justify-content:center;
+      min-height:100vh;
+      cursor:pointer;
+    }
+
+    main {
+      width:100%;
+      max-width:var(--maxw);
+      cursor:auto;
+      display:flex;
+      flex-direction:column;
+      gap:4rem;
+    }
+
+    /* Links */
+    .link{
+      position:relative;
+      text-decoration:none;
+      color:inherit;
+      font-weight:500;
+      padding-bottom:2px;
+    }
+    .link:after{
+      content:"";
+      position:absolute;
+      left:0; right:0; bottom:0;
+      height:1px;
+      background:currentColor;
+      opacity:.22;
+      transform:scaleX(0);
+      transition:transform .18s ease, opacity .18s ease;
+    }
+    .link:hover:after{ opacity:.55; transform:scaleX(1); }
+    .ul{
+      color:inherit;
+      text-decoration:underline;
+      text-decoration-color:hsl(var(--hue) var(--sat) 50% / .35);
+      text-underline-offset:4px;
+      text-decoration-thickness:1px;
+    }
+    .ul:hover{ color:var(--accent); text-decoration-color:currentColor; }
+
+    
+    main{ --maxw:62rem; gap:clamp(4.5rem,11vw,7.5rem); }
+    h1,h2,h3,p,ol,ul{ margin:0; } ul,ol{ list-style:none; padding:0; }
+    h1,h2{ font-family:var(--serif); font-weight:500; letter-spacing:-.03em; text-wrap:balance; }
+    h1{ font-size:clamp(2.9rem,7.2vw,5rem); line-height:1; } h2{ font-size:clamp(2rem,4.6vw,3rem); line-height:1.08; }
+    p,li{ font-size:1.1rem; line-height:1.5; } .weak{ color:var(--txt-weak); }
+    section{ display:flex; flex-direction:column; gap:2rem; scroll-margin-top:2rem; }
+    .back{ margin-bottom:-3.5rem; } .back a{ display:inline-flex; align-items:center; min-height:44px; font-size:1rem; }
+    :focus-visible{ outline:3px solid var(--accent); outline-offset:3px; }
+    .button{ align-self:flex-start; display:inline-flex; align-items:center; min-height:56px; padding:0 1.9rem; border:0; border-radius:999px; background:var(--txt); color:var(--bg); text-decoration:none; font-size:1.1rem; font-weight:600; }
+    .button:hover{ background:var(--accent); color:var(--bg); }
+    .hero{ display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:3rem; align-items:center; }
+    .hero>div:first-child{ display:flex; flex-direction:column; gap:1.5rem; } .hero p.weak{ font-size:1.3rem; max-width:27rem; }
+    .scene{ position:relative; background:var(--tint); border-radius:32px; min-height:27rem; padding:1.75rem; overflow:hidden; }
+    .bubble{ position:relative; z-index:1; max-width:15rem; background:var(--accent); color:var(--bg); padding:1rem 1.2rem; border-radius:22px 22px 22px 6px; font-weight:500; line-height:1.4; }
+    .arrow{ position:absolute; width:5.5rem; left:2.2rem; top:11.5rem; color:var(--accent); }
+    .phone{ position:absolute; right:1.75rem; bottom:-1.5rem; width:15rem; background:var(--bg); border:8px solid var(--txt); border-bottom:0; border-radius:34px 34px 0 0; padding:1.25rem 1.1rem 2.75rem; display:flex; flex-direction:column; gap:.7rem; }
+    .phone b{ font-size:.95rem; color:var(--txt-weak); font-weight:600; } .phone strong{ font-size:1.15rem; line-height:1.25; letter-spacing:-.015em; }
+    .phone i{ font-style:normal; display:flex; align-items:center; gap:.6rem; font-size:.95rem; } .phone u{ text-decoration:none; width:1.7rem; height:1.7rem; border-radius:50%; display:grid; place-items:center; background:var(--tint); font-weight:600; font-size:.85rem; }
+    .phone s{ margin-left:auto; width:2.6rem; height:.45rem; border-radius:9px; background:var(--accent); } .phone em{ font-style:normal; text-align:center; background:var(--accent); color:var(--bg); border-radius:12px; padding:.6rem; font-weight:600; font-size:.95rem; }
+    .pick{ display:grid; grid-template-columns:1fr 1fr; gap:1.25rem; }
+    .pick a{ display:flex; flex-direction:column; gap:1.1rem; padding:2rem; border-radius:28px; background:var(--tint); color:inherit; text-decoration:none; transition:transform .18s ease; } .pick a:hover{ transform:translateY(-3px); }
+    .mark{ width:4.5rem; height:4.5rem; } .pick h3{ font-size:1.6rem; font-weight:640; letter-spacing:-.025em; } .pick em{ font-style:normal; font-weight:600; color:var(--accent); }
+    .versus{ display:grid; grid-template-columns:1fr 1fr; gap:1.25rem; }
+    .versus>div{ border-radius:28px; padding:2rem; display:flex; flex-direction:column; gap:1.5rem; } .versus h3{ font-size:1.3rem; font-weight:640; }
+    .before{ border:2px dashed var(--rule); } .after{ background:var(--tint); }
+    .mess{ display:flex; flex-wrap:wrap; gap:.7rem .4rem; } .mess li{ padding:.55rem 1rem; border:1px solid var(--rule); border-radius:12px; color:var(--txt-weak); background:var(--bg); }
+    .mess li:nth-child(4n+1){ transform:rotate(-5deg); } .mess li:nth-child(4n+2){ transform:rotate(4deg) translateY(7px); } .mess li:nth-child(4n+3){ transform:rotate(-2deg) translateY(-3px); } .mess li:nth-child(4n){ transform:rotate(6deg); }
+    .done{ display:grid; grid-template-columns:1fr 1fr; gap:.8rem 1rem; } .done li{ display:flex; align-items:center; gap:.6rem; font-weight:500; } .tick{ width:1.5rem; flex:none; }
+    .logos{ display:flex; flex-wrap:wrap; gap:1.25rem 2.5rem; } .logos li{ display:flex; align-items:center; gap:.65rem; font-weight:600; font-size:1.15rem; } .logos svg{ width:1.75rem; height:1.75rem; }
+    .stepsTop{ display:flex; flex-wrap:wrap; align-items:end; justify-content:space-between; gap:1rem; }
+    .os{ display:inline-flex; padding:4px; border-radius:999px; background:var(--tint); } .os button{ font:600 1rem Inter,system-ui,sans-serif; min-height:44px; padding:0 1.2rem; border:0; border-radius:999px; background:none; color:inherit; cursor:pointer; } .os [aria-pressed=true]{ background:var(--txt); color:var(--bg); }
+    :root[data-os=mac] [data-os=win],:root[data-os=win] [data-os=mac]{ display:none; }
+    .steps li{ display:grid; grid-template-columns:3.5rem 11rem minmax(0,1fr); gap:0 1.25rem; align-items:center; padding:1.5rem 0; border-top:1px solid var(--rule); } .steps li:last-child{ border-bottom:1px solid var(--rule); }
+    .num{ font-family:var(--serif); font-size:3.2rem; line-height:1; color:var(--accent); } .steps h3{ font-size:1.35rem; font-weight:640; letter-spacing:-.015em; } .do{ display:flex; flex-direction:column; gap:.5rem; } .note{ color:var(--txt-weak); font-size:1rem; }
+    .term{ display:flex; align-items:center; gap:.75rem; background:hsl(var(--hue) 35% 13%); color:#fff; border-radius:16px; padding:.7rem .7rem .7rem 1.2rem; } .term code{ flex:1; min-width:0; font:500 1rem/1.7 ui-monospace,SFMono-Regular,Menlo,monospace; overflow-wrap:anywhere; }
+    .copy{ flex:none; min-width:5.6rem; min-height:44px; border:0; border-radius:11px; background:#fff; color:hsl(var(--hue) 35% 13%); font:600 1rem Inter,system-ui,sans-serif; cursor:pointer; }
+    .keys{ display:flex; flex-wrap:wrap; align-items:center; gap:.6rem; } kbd{ font:600 1.1rem Inter,system-ui,sans-serif; min-width:3.2rem; height:3.2rem; padding:0 1rem; display:grid; place-items:center; border-radius:12px; background:var(--tint); box-shadow:inset 0 -4px 0 var(--rule); }
+    .road{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.5fr); gap:3rem; align-items:center; } .road>div:first-child{ display:flex; flex-direction:column; gap:1.25rem; }
+    .panel{ background:var(--tint); border-radius:32px; padding:1.5rem; display:grid; grid-template-columns:1fr 1fr; gap:1rem; } .panel>*{ border-radius:20px; padding:1.25rem 1.4rem; background:var(--bg); display:flex; flex-direction:column; gap:.25rem; }
+    .panel .next{ grid-column:1/-1; background:var(--accent); color:var(--bg); padding:1.6rem; } .panel b{ font-weight:500; font-size:1rem; } .panel strong{ font-size:1.7rem; line-height:1.15; letter-spacing:-.025em; font-weight:640; } .panel .next strong{ font-size:clamp(2rem,4vw,2.7rem); } .panel span{ font-size:1rem; }
+    .find{ display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:3rem; align-items:center; } .find>div:last-child{ display:flex; flex-direction:column; gap:1.25rem; }
+    .chat{ background:var(--tint); border-radius:32px; padding:1.75rem; display:flex; flex-direction:column; gap:1rem; } .say{ align-self:flex-end; max-width:20rem; background:var(--accent); color:var(--bg); border-radius:22px 22px 6px 22px; padding:.9rem 1.2rem; font-weight:500; }
+    .person{ align-self:flex-start; max-width:25rem; background:var(--bg); border-radius:22px 22px 22px 6px; padding:1.25rem 1.4rem; display:grid; grid-template-columns:3rem 1fr; gap:.25rem 1rem; align-items:center; } .person u{ text-decoration:none; width:3rem; height:3rem; border-radius:50%; background:var(--accent); color:var(--bg); display:grid; place-items:center; font-weight:640; font-size:1.2rem; } .person b{ font-weight:640; } .person q{ grid-column:1/-1; font-family:var(--serif); font-size:1.35rem; line-height:1.35; margin-top:.5rem; }
+    .faq{ gap:0; } .faq h2{ margin-bottom:1.5rem; } details{ border-top:1px solid var(--rule); } details:last-child{ border-bottom:1px solid var(--rule); } summary{ cursor:pointer; padding:1.2rem 0; font-weight:600; font-size:1.15rem; } details p{ padding-bottom:1.3rem; color:var(--txt-weak); max-width:42rem; }
+    @media (max-width:760px){ body{ padding:1.75rem 1.15rem 5rem; } .hero,.pick,.versus,.road,.find{ grid-template-columns:minmax(0,1fr); gap:1.5rem; } .find>div:last-child{ order:-1; } .steps li{ grid-template-columns:2.5rem minmax(0,1fr); gap:.9rem .5rem; } .do{ grid-column:1/-1; } .pick a,.versus>div{ padding:1.5rem; } .term code{ font-size:.95rem; } .panel{ padding:1rem; } }
+    @media (max-width:430px){ .panel{ grid-template-columns:1fr; } .done li{ font-size:1rem; } }
+    @media (prefers-reduced-motion:reduce){ *{ transition:none!important; scroll-behavior:auto!important; } }
+  </style>
+  <script>document.documentElement.dataset.os=/Win/.test(navigator.platform)?"win":"mac";try{const h=localStorage.getItem("--hue");if(h)document.documentElement.style.setProperty("--hue",h)}catch(e){}</script>
+</head>
+<body>
+<main>
+  <nav class="back" aria-label="Site"><a class="link" href="index.html">Daniel Ahmadizadeh</a></nav>
+
+  <header class="hero">
+    <div><h1>Build an app one person needs.</h1><p class="weak">Tell Claude who it’s for. It builds the app with you. No coding.</p><a class="button" href="#start">Start building</a></div>
+    <div class="scene" role="img" aria-label="You tell Claude: Maya loses an hour every Friday chasing updates. Claude makes an app called Friday Notes.">
+  <p class="bubble">Maya loses an hour every Friday chasing her team for updates.</p>
+  <svg class="arrow" viewBox="0 0 120 60" aria-hidden="true"><path d="M6 12c30 40 66 42 100 22" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="m92 24 16 9-10 16" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div class="phone"><b>Friday Notes</b><strong>Hi Maya. Everyone’s update is in.</strong><i><u>T</u>Tom<s></s></i><i><u>I</u>Ines<s></s></i><i><u>R</u>Raj<s></s></i><em>Send the summary</em></div>
+</div>
+  </header>
+
+  <section>
+    <h2>Two free tools</h2>
+    <div class="pick">
+      <a href="#start"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="var(--accent)"/><path d="M32 12 50 21.5v21L32 52 14 42.5v-21z" fill="var(--bg)"/><path d="M14 21.5 32 31l18-9.500M32 31v21" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linejoin="round"/><path d="M23 16.75 41 26.25v7" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></svg><h3>The Pack</h3><p>Turns your idea into a live web app.</p><em>I know who it’s for</em></a>
+      <a href="#mcp"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="var(--accent)"/><circle cx="29" cy="29" r="16" fill="var(--bg)"/><path d="m41.5 41.5 9 9" stroke="var(--bg)" stroke-width="6" stroke-linecap="round"/><circle cx="29" cy="25" r="4.800" fill="var(--accent)"/><path d="M20.5 37.5a8.5 8.5 0 0 1 17 0" fill="var(--accent)"/></svg><h3>The MCP</h3><p>Finds real people who have the problem.</p><em>I need to find someone</em></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skip the setup</h2>
+    <div class="versus"><div class="before"><h3>On your own</h3><ul class="mess"><li>Login</li><li>Database</li><li>Google sign-in</li><li>Privacy page</li><li>Terms</li><li>Analytics</li><li>Feedback</li><li>Launch checks</li></ul></div><div class="after"><h3>With the Pack</h3><ul class="done"><li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="var(--accent)"/><path d="m7 12.5 3.3 3.300L17 9" fill="none" stroke="var(--bg)" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg>Login</li><li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="var(--accent)"/><path d="m7 12.5 3.3 3.300L17 9" fill="none" stroke="var(--bg)" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg>Database</li><li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="var(--accent)"/><path d="m7 12.5 3.3 3.300L17 9" fill="none" stroke="var(--bg)" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg>Google sign-in</li><li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="var(--accent)"/><path d="m7 12.5 3.3 3.300L17 9" fill="none" stroke="var(--bg)" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg>Privacy page</li><li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="var(--accent)"/><path d="m7 12.5 3.3 3.300L17 9" fill="none" stroke="var(--bg)" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg>Terms</li><li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="var(--accent)"/><path d="m7 12.5 3.3 3.300L17 9" fill="none" stroke="var(--bg)" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg>Analytics</li><li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="var(--accent)"/><path d="m7 12.5 3.3 3.300L17 9" fill="none" stroke="var(--bg)" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg>Feedback</li><li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="var(--accent)"/><path d="m7 12.5 3.3 3.300L17 9" fill="none" stroke="var(--bg)" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg>Launch checks</li></ul></div></div>
+    <ul class="logos" aria-label="Works with"><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg><span>Claude</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M11.9 1.036c-.015-.986-1.26-1.41-1.874-.637L.764 12.05C-.33 13.427.65 15.455 2.409 15.455h9.579l.113 7.51c.014.985 1.259 1.408 1.873.636l9.262-11.653c1.093-1.375.113-3.403-1.645-3.403h-9.642z"/></svg><span>Supabase</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="m12 1.608 12 20.784H0Z"/></svg><span>Vercel</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M9.854 14.5 5 9.647.854 5.5A.5.5 0 0 0 0 5.854V8.44a.5.5 0 0 0 .146.353L5 13.647l.147.146L9.854 18.5l.146.147v-.049c.065.03.134.049.207.049h2.586a.5.5 0 0 0 .353-.854L9.854 14.5zm0-5-4-4a.487.487 0 0 0-.409-.144.515.515 0 0 0-.356.21.493.493 0 0 0-.089.288V8.44a.5.5 0 0 0 .147.353l9 9a.5.5 0 0 0 .853-.354v-2.585a.5.5 0 0 0-.146-.354l-5-5zm1-4a.5.5 0 0 0-.854.354V8.44a.5.5 0 0 0 .147.353l4 4a.5.5 0 0 0 .853-.354V9.854a.5.5 0 0 0-.146-.354l-4-4zm12.647 11.515a3.863 3.863 0 0 1-2.232-1.1l-4.708-4.707a.5.5 0 0 0-.854.354v6.585a.5.5 0 0 0 .5.5H23.5a.5.5 0 0 0 .5-.5v-.6c0-.276-.225-.497-.499-.532zm-5.394.032a.8.8 0 1 1 0-1.6.8.8 0 0 1 0 1.6zM.854 15.5a.5.5 0 0 0-.854.354v2.293a.5.5 0 0 0 .5.5h2.293c.222 0 .39-.135.462-.309a.493.493 0 0 0-.109-.545L.854 15.501zM5 14.647.854 10.5a.5.5 0 0 0-.854.353v2.586a.5.5 0 0 0 .146.353L4.854 18.5l.146.147h2.793a.5.5 0 0 0 .353-.854L5 14.647z"/></svg><span>PostHog</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z"/></svg><span>Google</span></li></ul>
+  </section>
+
+  <section id="start">
+    <div class="stepsTop"><h2>Start in five steps</h2><div class="os" role="group" aria-label="Your computer"><button type="button" data-set="mac">Mac</button><button type="button" data-set="win">Windows</button></div></div>
+    <ol class="steps"><li><span class="num" aria-hidden="true">1</span><h3>Open Terminal</h3><div class="do"><div class="keys" data-os="mac"><kbd>⌘</kbd><kbd class="wide">Space</kbd><span>then type</span><kbd class="wide">Terminal</kbd></div><div class="keys" data-os="win"><kbd class="wide">Windows</kbd><span>then type</span><kbd class="wide">PowerShell</kbd></div></div></li><li><span class="num" aria-hidden="true">2</span><h3>Install Claude</h3><div class="do"><div class="term" data-os="mac"><code>curl -fsSL https://claude.ai/install.sh | bash</code><button type="button" class="copy">Copy</button></div><div class="term" data-os="win"><code>irm https://claude.ai/install.ps1 | iex</code><button type="button" class="copy">Copy</button></div><p class=note>Then close the window and open a new one.</p></div></li><li><span class="num" aria-hidden="true">3</span><h3>Add the Pack</h3><div class="do"><div class="term"><code>claude plugin marketplace add dahmadizadeh/start-with-one<br>claude plugin install start-with-one@start-with-one</code><button type="button" class="copy">Copy</button></div></div></li><li><span class="num" aria-hidden="true">4</span><h3>Open Claude</h3><div class="do"><div class="term"><code>mkdir my-first-app<br>cd my-first-app<br>claude</code><button type="button" class="copy">Copy</button></div></div></li><li><span class="num" aria-hidden="true">5</span><h3>Start</h3><div class="do"><div class="term"><code>/start-with-one:start</code><button type="button" class="copy">Copy</button></div></div></li></ol>
+  </section>
+
+  <section class="road">
+    <div><h2>Know what to do next</h2><p class="weak">Every app comes with a private page that shows who’s using it and who to talk to today.</p></div>
+    <div class="panel" role="img" aria-label="Example: Do this next, talk to Ines. Your One is Maya. 1 of 1 would miss it."><div class="next"><b>Do this next</b><strong>Talk to Ines.</strong><span>New today. Ask what they were hoping for.</span></div><div><b>Your One</b><strong>Maya</strong><span>It helped 9 times</span></div><div><b>Would miss it</b><strong>1 of 1</strong><span>Read the reason</span></div></div>
+  </section>
+
+  <section class="find" id="mcp">
+    <div class="chat" role="img" aria-label="Example: You ask who to talk to about restaurant no-shows. Claude shows a restaurant owner who posted about it."><p class="say">Who has a problem with restaurant no-shows?</p><div class="person"><u>R</u><div><b>Rosa</b><br><span class="weak">Restaurant owner</span></div><q>Six empty tables on a Saturday. Again.</q></div></div>
+    <div><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="var(--accent)"/><circle cx="29" cy="29" r="16" fill="var(--bg)"/><path d="m41.5 41.5 9 9" stroke="var(--bg)" stroke-width="6" stroke-linecap="round"/><circle cx="29" cy="25" r="4.800" fill="var(--accent)"/><path d="M20.5 37.5a8.5 8.5 0 0 1 17 0" fill="var(--accent)"/></svg><h2>No one yet? Find them.</h2><p class="weak">The MCP works inside Claude. It finds people describing the problem in public. This is a made-up example.</p><a class="button" href="https://app.startwithone.vc/get-mcp">Get the MCP</a></div>
+  </section>
+
+  <section class="faq">
+    <h2>Before you start</h2>
+    <details><summary>What does it cost?</summary><p>Both tools are free, and the MCP is in beta. The Pack needs a paid Claude plan. The other services have free plans to start.</p></details>
+    <details><summary>What do I have to do?</summary><p>Make your accounts, approve your privacy page, and say yes before it goes live. Then talk to the person you built it for.</p></details>
+    <details><summary>What if I get stuck?</summary><p>Tell Claude what you see. If your Mac offers to install developer tools, say yes and run the step again.</p></details>
+  </section>
+</main>
+<script>
+  const root=document.documentElement, set=os=>{root.dataset.os=os;document.querySelectorAll("[data-set]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.set===os));};
+  set(root.dataset.os);
+  document.querySelectorAll("[data-set]").forEach(b=>b.addEventListener("click",()=>set(b.dataset.set)));
+  document.querySelectorAll(".copy").forEach(b=>b.addEventListener("click",async()=>{
+    const code=b.previousElementSibling;
+    try{await navigator.clipboard.writeText(code.innerText.trim());b.textContent="Copied";}
+    catch(e){getSelection().selectAllChildren(code);b.textContent="Press ⌘C";}
+    setTimeout(()=>b.textContent="Copy",1800);
+  }));
+</script>
+</body>
+</html>
