@@ -254,6 +254,8 @@
     .rows li{ display:grid; grid-template-columns:11.5rem minmax(0,1fr); gap:.35rem 1.75rem; padding:1.4rem 0; border-bottom:1px solid var(--rule); }
     .rows .small{ line-height:1.45; margin-top:.2rem; }
 
+    .faq details{ border-top:1px solid var(--rule); } .faq details:last-child{ border-bottom:1px solid var(--rule); }
+    .faq details summary{ justify-content:space-between; gap:1rem; font-size:1.05rem; font-weight:600; line-height:1.35; padding:.85rem 0; } .faq details summary:after{ flex:none; } .faq details p{ margin:0; padding:0 1.5rem 1.1rem 0; line-height:1.6; }
     .steps{ counter-reset:step; display:flex; flex-direction:column; gap:1.6rem; }
     .steps li{ counter-increment:step; display:grid; grid-template-columns:2.25rem minmax(0,1fr); }
     .steps li:before{ content:counter(step); font-family:var(--serif); font-size:1.7rem; line-height:1.1; color:var(--accent); }
@@ -438,6 +440,25 @@
       <div class="fact"><strong>Workshops</strong><span>Babson, KLAK (Iceland), Hatch (Sri Lanka)</span></div>
     </div>
     <p class="body">Universities and accelerators: I give guest lectures, workshops, and full courses. <a class="ul" href="mailto:daniel.ahmadizadeh@gmail.com?subject=Start%20With%20One%20at%20our%20school">Email me</a>, or read <a class="ul" href="/testimonials">what founders and students say</a>.</p>
+  </section>
+
+  <section id="questions" class="faq">
+    <h2>What do founders ask about Start With One?</h2>
+    <div>
+      <details><summary>Who created Start With One?</summary><p>I did. I’m Daniel Ahmadizadeh. I’ve been CEO of two Y Combinator companies, and I teach the framework at NYU, Columbia and Stanford.</p></details>
+      <details><summary>How do I know someone really is my one?</summary><p>They give you something that costs them: a meaningful amount of money, time or reputation. Paying you counts. So does an hour on a call every week, or telling their colleagues about you. Filling out a survey takes two seconds, so it doesn’t.</p></details>
+      <details><summary>What if I don’t know anyone with the problem?</summary><p>Go where they already spend time. When I was building for real estate agents, they weren’t on LinkedIn, so I started a Facebook community for them. Write about the pain, not your solution. People who have it will reply, or tag someone who does.</p></details>
+      <details><summary>How do I email someone I’ve never met?</summary><p>Don’t ask for a job, money or a call in the first email. Say something true and specific about their work, or ask one question you really want answered. Then follow up with what you’ve done since. It took me eleven emails and three and a half years to get a reply from Airbnb’s CEO, Brian Chesky.</p></details>
+      <details><summary>Can I be my own one?</summary><p>Yes, to begin with. You know the pain is real, and you’ll know when it’s gone. Your next job is to find out whether anyone else has it too.</p></details>
+      <details><summary>Do I need a product first?</summary><p>No. You need a brick: something imperfect that helps right now. Airbnb’s was an air mattress on the floor.</p></details>
+      <details><summary>What if almost nobody cares about my idea yet?</summary><p>You don’t need a crowd. You need one person who cares a lot. Investors kept turning Airbnb down after its first guests had already paid to sleep on an air mattress.</p></details>
+      <details><summary>How is this different from customer discovery?</summary><p>It’s customer discovery with a harder test. You name a real person, not a persona, and they don’t count until they give you money, time or reputation. Scaling comes after that.</p></details>
+      <details><summary>How do I go from one customer to many?</summary><p>Ask your one who else has the problem. George knows other Georges. Then use what you learned from the first one, like their words, where they spend time and what they pay, to reach the next ten.</p></details>
+      <details><summary>When should I pivot?</summary><p>If someone won’t give you money, time or reputation, move on to the next person or the next problem. If customers already care, slow down. At Riley I rushed to automate a service people were paying for, and revenue fell from $85K a month to $10K.</p></details>
+      <details><summary>Does this help me raise money?</summary><p>It makes your pitch real. One founder says they’ll be a billion-dollar company. Another tells you about one person, what they pay and how many more are like them. Most people believe the second. And ask investors for advice before you ask for money.</p></details>
+      <details><summary>Do I have to quit my job?</summary><p>No. Solve the problem for one person first. That’s a small risk, and it tells you whether the bigger one is worth taking.</p></details>
+      <details><summary>Could my one be an AI agent?</summary><p>Someone asked me this in Istanbul, and I don’t have a story like that yet. The test should be the same: does the agent, or the person it works for, give you money, time or reputation?</p></details>
+    </div>
   </section>
 
   <section class="cta">

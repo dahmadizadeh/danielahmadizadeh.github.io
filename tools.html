@@ -207,6 +207,7 @@
     .chat{ background:var(--tint); border-radius:32px; padding:1.75rem; display:flex; flex-direction:column; gap:1rem; } .say{ align-self:flex-end; max-width:20rem; background:var(--accent); color:var(--bg); border-radius:22px 22px 6px 22px; padding:.9rem 1.2rem; font-weight:500; }
     .person{ align-self:flex-start; max-width:25rem; background:var(--bg); border-radius:22px 22px 22px 6px; padding:1.25rem 1.4rem; display:grid; grid-template-columns:3rem 1fr; gap:.25rem 1rem; align-items:center; } .person u{ text-decoration:none; width:3rem; height:3rem; border-radius:50%; background:var(--accent); color:var(--bg); display:grid; place-items:center; font-weight:640; font-size:1.2rem; } .person b{ font-weight:640; } .person q{ grid-column:1/-1; font-family:var(--serif); font-size:1.35rem; line-height:1.35; margin-top:.5rem; }
     .faq{ gap:0; } .faq h2{ margin-bottom:1.5rem; } details{ border-top:1px solid var(--rule); } details:last-child{ border-bottom:1px solid var(--rule); } summary{ cursor:pointer; padding:1.2rem 0; font-weight:600; font-size:1.15rem; } details p{ padding-bottom:1.3rem; color:var(--txt-weak); max-width:42rem; }
+    .faq h3{ margin:2.2rem 0 .8rem; font-size:1.35rem; font-weight:640; letter-spacing:-.015em; } .faq h2+h3{ margin-top:0; } .faq .more{ margin-top:1.75rem; }
     .hello{ flex-direction:row; align-items:center; gap:2.5rem; } .hello img{ width:10rem; height:10rem; border-radius:50%; object-fit:cover; background:var(--tint); flex:none; } .hello div{ display:flex; flex-direction:column; gap:.8rem; } .hello p{ font-family:var(--serif); font-size:1.45rem; line-height:1.45; max-width:44rem; }
     .facts3{ display:grid; grid-template-columns:repeat(3,1fr); gap:1.25rem; } .facts3 li{ background:var(--tint); border-radius:28px; padding:1.75rem; display:flex; flex-direction:column; gap:.8rem; } .facts3 strong{ font-family:var(--serif); font-weight:500; font-size:clamp(3rem,6vw,4.3rem); line-height:1; letter-spacing:-.04em; } .facts3 a{ margin-top:auto; font-size:1rem; align-self:flex-start; padding:.4rem 0; }
     .dots{ display:flex; gap:.5rem; height:1.5rem; } .dots i{ width:1.5rem; border-radius:50%; background:var(--rule); } .dots .on{ background:var(--accent); } .bar{ height:1.5rem; border-radius:99px; background:var(--rule); overflow:hidden; } .bar i{ display:block; height:100%; background:var(--accent); }
@@ -332,20 +333,38 @@
 
   <section class="faq" id="questions">
     <h2>Questions people ask</h2>
-    <details><summary>Who is this for?</summary><p>Anyone with a project they want to start, especially students and first-time founders. It could be a business, a class project or something for your community.</p></details>
-    <details><summary>Do I need all four steps?</summary><p>Start where you are. If you know who has the problem, go to step 2. If you’ve already talked to them, go to step 3.</p></details>
-    <details><summary>Is one person enough to raise money?</summary><p>Usually not by itself. But one person you’ve really helped makes the rest of your pitch easier to believe. Show how you’ll reach the next ones too.</p></details>
-    <details><summary>Does starting with one mean staying small?</summary><p>No. If you know one person well, you know what to say, where to find people like them and what they’d pay. That’s how you grow.</p></details>
-    <details><summary>Do I need to know how to code?</summary><p>No. You describe what you want and Claude writes the code. Your job is to say who it’s for, try it and say what’s wrong.</p></details>
-    <details><summary>What if I don’t have an idea?</summary><p>Good. Start with a person instead. Ask someone you know what wasted their time this week. The MCP can help you find more people.</p></details>
-    <details><summary>Is Terminal safe?</summary><p>Yes, if you know what you’re pasting. Only use commands from places you trust. Claude asks before it changes things on your computer, so read what it asks before you say yes.</p></details>
-    <details><summary>What does it cost?</summary><p>The Pack is free, and the MCP is free while it’s in beta. Check ChatGPT’s site for what its free plan includes. The Pack needs a <a class="ul" href="https://claude.com/pricing">paid Claude plan</a>. Supabase, Vercel and PostHog have free plans to start. Vercel’s is for personal projects, so you’ll need a paid plan once you charge people.</p></details>
-    <details><summary>What’s an MCP?</summary><p>A way to give Claude a new ability. This one lets it search for people who describe a problem in public posts, and keep track of who you’ve talked to.</p></details>
-    <details><summary>Do I own what I build?</summary><p>Yes. The code is on your computer, and the accounts are in your name. You can change it, move it or sell it.</p></details>
-    <details><summary>Can I make a phone app?</summary><p>You’ll make a web app that works on phones. People can add it to their home screen and open it like an app. It won’t be in the App Store.</p></details>
-    <details><summary>Is it ready for real customers?</summary><p>It’s a careful start. Each person’s data is kept private, and a launch check runs before you go live. The privacy page and terms are drafts, not legal advice. If you handle health, money or children’s data, get an expert to look first.</p></details>
-    <details><summary>What happens to my data?</summary><p>The Pack sends me nothing. Claude and the services you connect see what you give them. The MCP keeps what you save in it, and its <a class="ul" href="https://app.startwithone.vc/privacy">privacy page</a> explains how.</p></details>
-    <details><summary>What if I get stuck?</summary><p>Tell Claude exactly what you see. That fixes most things. If it doesn’t, <a class="ul" href="mailto:daniel.ahmadizadeh@gmail.com?subject=Start%20With%20One">email me</a> what you typed and what happened. It helps me make this better.</p></details>
+    <h3>Getting started</h3>
+    <div>
+      <details><summary>Who is this for?</summary><p>Anyone with a project they want to start, especially students and first-time founders. It could be a business, a class project or something for your community.</p></details>
+      <details><summary>Where should I start?</summary><p>Start where you are. If you know who has the problem, go to step 2. If you’ve already talked to them, go to step 3.</p></details>
+      <details><summary>What if I don’t have an idea?</summary><p>Good. Start with a person instead. Ask someone you know what wasted their time this week. The MCP can help you find more people.</p></details>
+      <details><summary>Do I need to know how to code?</summary><p>No. You describe what you want and Claude writes the code. Your job is to say who it’s for, try it and say what’s wrong.</p></details>
+      <details><summary>Which tool does what?</summary><p>The MCP finds people with a problem. The call playbook helps you talk to them. The Pack helps you build something for them. The pitch deck helps you tell the story. Use one or all four.</p></details>
+    </div>
+    <h3>Finding and talking to people</h3>
+    <div>
+      <details><summary>How do I get someone to talk to me?</summary><p>Start with someone you already know. If you’re writing to a stranger, keep it short, say why you picked them, and ask one question you really want answered. Don’t pitch. If they don’t reply, follow up.</p></details>
+      <details><summary>What if they love it but won’t pay?</summary><p>Ask for something else that costs them, like an hour next week or an introduction to someone with the same problem. If they won’t give you money, time or an introduction, thank them and find the next person.</p></details>
+      <details><summary>How many people should I talk to?</summary><p>Keep going until one person gives you something real: money, their time or an introduction. Then find a second person like them.</p></details>
+      <details><summary>Is one person enough to raise money?</summary><p>Usually not by itself. But one person you’ve really helped makes the rest of your pitch easier to believe. Show how you’ll reach the next ones too.</p></details>
+      <details><summary>Does starting with one mean staying small?</summary><p>No. If you know one person well, you know what to say, where to find people like them and what they’d pay. That’s how you grow.</p></details>
+    </div>
+    <h3>The tools</h3>
+    <div>
+      <details><summary>What’s an MCP?</summary><p>A way to give Claude a new ability. This one lets it search for people who describe a problem in public posts, and keep track of who you’ve talked to.</p></details>
+      <details><summary>What does it cost?</summary><p>The Pack is free, and the MCP is free while it’s in beta. Check ChatGPT’s site for what its free plan includes. The Pack needs a <a class="ul" href="https://claude.com/pricing">paid Claude plan</a>. Supabase, Vercel and PostHog have free plans to start. Vercel’s is for personal projects, so you’ll need a paid plan once you charge people.</p></details>
+      <details><summary>Is Terminal safe?</summary><p>Yes, if you know what you’re pasting. Only use commands from places you trust. Claude asks before it changes things on your computer, so read what it asks before you say yes.</p></details>
+      <details><summary>Can I edit the pitch deck?</summary><p>Yes. Choose “Make your own copy” and it opens in your Google Slides. Change anything you like.</p></details>
+      <details><summary>Can I make a phone app?</summary><p>You’ll make a web app that works on phones. People can add it to their home screen and open it like an app. It won’t be in the App Store.</p></details>
+    </div>
+    <h3>Once you’ve built something</h3>
+    <div>
+      <details><summary>Is it ready for real customers?</summary><p>It’s a careful start. Each person’s data is kept private, and a launch check runs before you go live. The privacy page and terms are drafts, not legal advice. If you handle health, money or children’s data, get an expert to look first.</p></details>
+      <details><summary>Do I own what I build?</summary><p>Yes. The code is on your computer, and the accounts are in your name. You can change it, move it or sell it.</p></details>
+      <details><summary>What happens to my data?</summary><p>The Pack sends me nothing. Claude and the services you connect see what you give them. The MCP keeps what you save in it, and its <a class="ul" href="https://app.startwithone.vc/privacy">privacy page</a> explains how.</p></details>
+      <details><summary>What if I get stuck?</summary><p>Tell Claude exactly what you see. That fixes most things. If it doesn’t, <a class="ul" href="mailto:daniel.ahmadizadeh@gmail.com?subject=Start%20With%20One">email me</a> what you typed and what happened. It helps me make this better.</p></details>
+    </div>
+    <p class="more">More on the method: <a class="ul" href="/start-with-one#questions">what founders ask about Start With One</a>.</p>
   </section>
 </main>
 <script>
