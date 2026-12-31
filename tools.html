@@ -263,7 +263,7 @@
     <h1>AI tools to get your idea off the ground.</h1>
     <p class="weak">What do you need help with? Pick one and go. You can start anywhere.</p>
     <div class="needs" role="group" aria-label="What do you need?"><button type="button" data-want="all" aria-pressed="true">Show me everything</button><button type="button" data-want="build" aria-pressed="false">Build something</button><button type="button" data-want="find" aria-pressed="false">Find people</button><button type="button" data-want="talk" aria-pressed="false">Talk to users</button><button type="button" data-want="raise" aria-pressed="false">Raise money</button></div>
-    <p class="tip" id="tip" role="status">12 tools. You don’t have to code to use any of them.</p>
+    <p class="tip" id="tip" role="status">13 tools. You don’t have to code to use any of them.</p>
     <ul class="shelf">
       <li data-tool="the-pack" data-need="build"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 5 41 14v20L24 43 7 34V14zM7 14l17 9 17-9M24 23v20"/></svg><small>Build</small><h3>The Pack</h3><p>Tell Claude what you want and build a web app, with login and a database.</p><span class="in">Claude Code</span><a class="go" href="#start">Set it up</a></li>
       <li data-tool="plan-first-version" data-need="build"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6h20l8 8v28H10zM17 22h14M17 30h14"/></svg><small>Build</small><h3>Plan my first version</h3><p>Turn a big idea into something you can build this week.</p><span class="in">Claude or ChatGPT</span><details class="peek"><summary>See it first</summary><pre>Help me turn my idea into a first version I can build this week.
@@ -283,6 +283,16 @@ Ask me, one question at a time, about my week: what wasted my time, what people 
 
 After about six questions, show me up to three problems, strongest first. Only use what I told you, and don't split one problem into two. If there's only one, just show me one. For each, tell me what I said that points to it, who else might have it (that part is a guess), who to ask first, and one small thing I could try this week.</pre></details><button type="button" class="go" data-copy>Copy the prompt</button></li>
       <li data-tool="start-with-one-mcp" data-need="find"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="21" cy="21" r="14"/><path d="m31 31 11 11"/></svg><small>Find people</small><h3>Start With One MCP</h3><p>Find people who are talking about a problem in public.</p><span class="in">Claude</span><a class="go" href="https://app.startwithone.vc/get-mcp">Get the MCP</a></li>
+      <li data-tool="gtm-plan" data-need="find"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h38L28 26v14l-8-5V26z"/></svg><small>Find people</small><h3>Get your first users</h3><p>Built something? Claude works out who to reach, where to find them and what to say.</p><span class="in">Claude Code, with the Pack</span><details class="peek"><summary>See what you get</summary><pre>Who your buyer is, and how big the market is
+Two channels to test, and when to stop
+Events to go to, and who to invite to dinner
+Your first 20 people, with a message ready for each
+One private page to run it from
+
+After your calls, it uses what people said to improve your message and find better people. Nothing is sent without you.
+
+First add the Pack. Then open your project in Claude Code and type:
+/start-with-one:gtm</pre></details><a class="go" href="#start">Get the Pack</a></li>
       <li data-tool="write-first-message" data-need="find"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h38v27H5zM5 13l19 14 19-14"/></svg><small>Find people</small><h3>Write a first message</h3><p>Ask someone for a chat without sounding like a sales pitch.</p><span class="in">Claude or ChatGPT</span><details class="peek"><summary>See it first</summary><pre>Help me write a short message asking someone for a 15-minute chat.
 
 Ask me who I am, who they are, why I picked them and what I want to learn. If my reason isn't about them, help me find a better one before you write. Then write one version under 60 words.
@@ -401,6 +411,7 @@ At the end, tell me my strongest answer, my weakest answer, and what I should go
     <div>
       <details><summary>How do I get someone to talk to me?</summary><p>Start with someone you already know. If you’re writing to a stranger, keep it short, say why you picked them, and ask one question you really want answered. Don’t pitch. If they don’t reply, follow up.</p></details>
       <details><summary>What if they love it but won’t pay?</summary><p>Ask for something else that costs them, like an hour next week or an introduction to someone with the same problem. If they won’t give you money, time or an introduction, thank them and find the next person.</p></details>
+      <details><summary>I already have the Pack. How do I get the new tool?</summary><p>In Terminal, run <code>claude plugin marketplace update start-with-one</code>, then <code>claude plugin update start-with-one@start-with-one</code>. Restart Claude, open your project and type <code>/start-with-one:gtm</code>.</p></details>
       <details><summary>How many people should I talk to?</summary><p>Keep going until one person gives you something real: money, their time or an introduction. Then find a second person like them.</p></details>
       <details><summary>Is one person enough to raise money?</summary><p>Usually not by itself. But one person you’ve really helped makes the rest of your pitch easier to believe. Show how you’ll reach the next ones too.</p></details>
       <details><summary>Does starting with one mean staying small?</summary><p>No. If you know one person well, you know what to say, where to find people like them and what they’d pay. That’s how you grow.</p></details>
@@ -433,7 +444,7 @@ At the end, tell me my strongest answer, my weakest answer, and what I should go
     catch(e){getSelection().selectAllChildren(code);b.textContent="Press ⌘C";}
     setTimeout(()=>b.textContent="Copy",1800);
   }));
-  const tips={all:"12 tools. You don’t have to code to use any of them.",build:"Start small. If you can finish it this week, you’ll learn more.",find:"Someone you already know is the easiest place to start.",talk:"Listen first. You’re there to learn, not to sell.",raise:"One person you’ve helped makes a big idea easier to believe."};
+  const tips={all:"13 tools. You don’t have to code to use any of them.",build:"Start small. If you can finish it this week, you’ll learn more.",find:"Someone you already know is the easiest place to start.",talk:"Listen first. You’re there to learn, not to sell.",raise:"One person you’ve helped makes a big idea easier to believe."};
   document.querySelectorAll("[data-want]").forEach(b=>b.addEventListener("click",()=>{ const w=b.dataset.want; document.querySelectorAll("[data-want]").forEach(x=>x.setAttribute("aria-pressed",x===b)); document.querySelectorAll("[data-need]").forEach(c=>c.hidden=w!=="all"&&c.dataset.need!==w); document.getElementById("tip").textContent=tips[w]; }));
   document.querySelectorAll("[data-copy]").forEach(b=>{ const was=b.textContent; b.addEventListener("click",async()=>{ const d=b.previousElementSibling; try{ await navigator.clipboard.writeText(d.querySelector("pre").textContent); b.textContent="Copied. Now paste it"; }catch(e){ d.open=true; b.textContent="Copy it from above"; } setTimeout(()=>b.textContent=was,2500); }); });
   const said={a:"Maybe they’re right. But you only have their word for it.",b:"One person isn’t a whole market. But it’s real, and it shows where to find the next one."};
